@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volvo Group · DxD · Skills Landscape</title>
+<style>
+/* VGDS: Volvo Novum typeface from cdn.designsystem.volvogroup.com */
+@font-face{font-family:"Volvo Novum";src:url("https://cdn.designsystem.volvogroup.com/2-4-0/fonts/volvo-novum/VolvoNovum3-Light.woff2");font-display:swap;font-weight:200}
+@font-face{font-family:"Volvo Novum";src:url("https://cdn.designsystem.volvogroup.com/2-4-0/fonts/volvo-novum/VolvoNovum3-SemiLight.woff2");font-display:swap;font-weight:300}
+@font-face{font-family:"Volvo Novum";src:url("https://cdn.designsystem.volvogroup.com/2-4-0/fonts/volvo-novum/VolvoNovum3-Regular.woff2");font-display:swap;font-weight:400}
+@font-face{font-family:"Volvo Novum";src:url("https://cdn.designsystem.volvogroup.com/2-4-0/fonts/volvo-novum/VolvoNovum3-Bold.woff2");font-display:swap;font-weight:700}
+</style>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--bg2:#fafafa;--bg3:#f5f5f5;--bg4:#ebebeb;
+  --brd:#e1e1e1;--brd2:#c8c8c8;
+  --txt:#212121;--txt2:#575757;--txt3:#6b6b6b;
+  --acc:#2a609d;
+  --ev-bg:rgba(186,117,23,.11);--ev-brd:rgba(186,117,23,.28);--ev-t:#9a6400;
+  --am-bg:rgba(37,99,199,.11);--am-brd:rgba(37,99,199,.28);--am-t:#2563eb;
+  --en-bg:rgba(59,109,17,.11);--en-brd:rgba(59,109,17,.28);--en-t:#3d7a1c;
+  --jm:#177844;--jm-s:rgba(78,205,180,.09);--jm-b:#b0e0c0;
+  --okr-p:#2563eb;--okr-ps:rgba(91,143,249,.14);--okr-pb:rgba(91,143,249,.3);
+  --okr-j:#177844;--okr-js:rgba(78,205,180,.14);--okr-jb:rgba(78,205,180,.3);
+  --okr-g:#9a6400;--okr-gs:rgba(240,168,74,.14);--okr-gb:rgba(240,168,74,.3);
+  --uxd-bg:rgba(200,110,60,.10);--uxd-t:#b84d1a;--uxd-brd:rgba(90,26,10,.6);
+  --uxr-bg:rgba(37,99,199,.18);--uxr-t:#2563eb;--uxr-brd:rgba(37,99,199,.35);
+  --sd-bg:rgba(59,109,17,.18);--sd-t:#3d7a1c;--sd-brd:rgba(59,109,17,.35);
+  --ge-bg:rgba(95,94,90,.18);--ge-t:#636155;--ge-brd:rgba(95,94,90,.35);
+  --lv-pro:#2a1a4a;--lv-midt:#6b3fa0;
+  --lv-sen:#1a3a0a;--lv-sent:#3d7a1c;
+  --lv-pri:#3a1a0a;--lv-prit:#b84d1a;
+  --r:8px;--r2:12px;
+}
+html{background:var(--bg)}
+body{min-height:100vh;background:var(--bg);color:var(--txt);font-family:'Volvo Novum',sans-serif;font-size:13px}
+
+/* HEADER */
+header{padding:18px 24px 14px;border-bottom:1px solid var(--brd);background:var(--bg);position:sticky;top:0;z-index:100}
+.hd-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:12px;gap:16px}
+.hd-eyebrow{font-size:12.5px;color:var(--txt3);letter-spacing:.12em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;margin-bottom:4px}
+.hd-title{font-size:17px;font-weight:700;color:var(--txt);letter-spacing:-.03em;margin-bottom:3px}
+.hd-sub{font-size:14px;color:var(--txt2);line-height:1.6;max-width:800px}
+.hd-controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 24px;background:var(--bg2);border-bottom:1px solid var(--brd)}
+.ctrl-label{font-size:12.5px;color:var(--txt3);letter-spacing:.08em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif}
+.pill{font-size:13px;padding:3px 9px;border-radius:20px;border:1px solid var(--brd2);background:transparent;color:var(--txt2);cursor:pointer;transition:all .12s;font-family:'Volvo Novum',sans-serif}
+.pill:hover{background:var(--bg4);color:var(--txt)}
+.pill.on{background:var(--bg4);border-color:var(--acc);color:var(--am-t)}
+.pill.on-ev{background:var(--ev-bg);border-color:var(--ev-brd);color:var(--ev-t)}
+.pill.on-am{background:var(--am-bg);border-color:var(--am-brd);color:var(--am-t)}
+.pill.on-en{background:var(--en-bg);border-color:var(--en-brd);color:var(--en-t)}
+.pill.on-p{background:var(--okr-ps);border-color:var(--okr-pb);color:var(--okr-p)}
+.pill.on-j{background:var(--okr-js);border-color:var(--okr-jb);color:var(--okr-j)}
+.pill.on-g{background:var(--okr-gs);border-color:var(--okr-gb);color:var(--okr-g)}
+.sep{width:1px;height:14px;background:var(--brd);flex-shrink:0}
+
+/* EXPLAINER */
+.explainer{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:14px 24px;background:var(--bg2);border-bottom:1px solid var(--brd)}
+.exp-card{padding:11px 13px;border-radius:var(--r);border:1px solid}
+.exp-card.ev{background:var(--ev-bg);border-color:var(--ev-brd)}
+.exp-card.am{background:var(--am-bg);border-color:var(--am-brd)}
+.exp-card.en{background:var(--en-bg);border-color:var(--en-brd)}
+.exp-badge{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;margin-bottom:4px}
+.ev .exp-badge{color:var(--ev-t)}.am .exp-badge{color:var(--am-t)}.en .exp-badge{color:var(--en-t)}
+.exp-title{font-size:14px;font-weight:600;color:var(--txt);margin-bottom:3px;line-height:1.3}
+.exp-desc{font-size:13px;color:var(--txt2);line-height:1.6}
+
+/* JOURNEY SPOTLIGHT */
+.jm-spotlight{padding:14px 24px;border-bottom:1px solid var(--jm-b);background:var(--jm-s)}
+.jm-sh{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.jm-dot{width:7px;height:7px;border-radius:50%;background:var(--jm);flex-shrink:0}
+.jm-title{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--jm);font-family:'Volvo Novum',sans-serif}
+.jm-sub{font-size:14px;color:#177844;max-width:600px}
+.jm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-top:9px}
+.jm-card{background:rgba(78,205,180,.06);border:1px solid var(--jm-b);border-left:2px solid var(--jm);border-radius:var(--r);padding:10px 14px;cursor:pointer;transition:all .15s}
+.jm-card:hover{background:rgba(78,205,180,.12);transform:translateY(-1px)}
+.jm-chead{display:flex;flex-direction:column;gap:4px;margin-bottom:3px}
+.jm-cbadges{display:flex;gap:4px}
+.jm-cname{font-size:14px;font-weight:600;color:var(--jm)}
+.jm-sig{font-size:11px;padding:2px 5px;border-radius:2px;font-family:'Volvo Novum',sans-serif;font-weight:600}
+.jm-sig.ev{background:var(--ev-bg);color:var(--ev-t);border:1px solid var(--ev-brd)}
+.jm-sig.am{background:var(--am-bg);color:var(--am-t);border:1px solid var(--am-brd)}
+.jm-sig.en{background:var(--en-bg);color:var(--en-t);border:1px solid var(--en-brd)}
+.jm-disc{font-size:11px;padding:1px 4px;border-radius:2px;font-family:'Volvo Novum',sans-serif}
+.jm-disc.uxd{background:var(--uxd-bg);color:var(--uxd-t)}
+.jm-disc.uxr{background:var(--uxr-bg);color:var(--uxr-t)}
+.jm-disc.sd{background:var(--sd-bg);color:var(--sd-t)}
+.jm-disc.ge{background:var(--ge-bg);color:var(--ge-t)}
+.jm-expand-hint{font-size:11.5px;color:#2a6a50;margin-top:3px;font-family:'Volvo Novum',sans-serif}
+
+/* STATS */
+.stats-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--brd);margin:16px 24px 18px;border-radius:var(--r);overflow:hidden}
+.stat-cell{background:var(--bg2);padding:10px 14px;text-align:center}
+.stat-n{font-size:20px;font-weight:700;letter-spacing:-.04em}
+.stat-n.ev{color:var(--ev-t)}.stat-n.am{color:var(--am-t)}.stat-n.en{color:var(--en-t)}
+.stat-l{font-size:11.5px;color:var(--txt3);margin-top:2px;font-family:'Volvo Novum',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+
+/* MAIN GRID */
+.main{padding:4px 24px 80px;display:flex;flex-direction:column;gap:22px}
+.disc-section{display:flex;flex-direction:column;gap:7px}
+.disc-header{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.disc-label-big{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;padding:3px 9px;border-radius:3px;border:1px solid}
+.disc-label-big.uxd{background:var(--uxd-bg);border-color:var(--uxd-brd);color:var(--uxd-t)}
+.disc-label-big.uxr{background:var(--uxr-bg);border-color:var(--uxr-brd);color:var(--uxr-t)}
+.disc-label-big.sd{background:var(--sd-bg);border-color:var(--sd-brd);color:var(--sd-t)}
+.disc-label-big.ge{background:var(--ge-bg);border-color:var(--ge-brd);color:var(--ge-t)}
+.disc-desc{font-size:13px;color:var(--txt3)}
+.disc-line{flex:1;height:1px;background:var(--brd)}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:7px}
+
+/* SKILL CARD */
+.sk-card{background:var(--bg2);border:1px solid var(--brd);border-radius:var(--r2);padding:12px 13px;transition:all .18s;display:flex;flex-direction:column;gap:7px;cursor:pointer}
+.sk-card:hover{border-color:var(--brd2);background:var(--bg3);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.sk-card.dimmed{opacity:.08;pointer-events:none}
+.sk-card.ev{border-left:2px solid var(--ev-t)}
+.sk-card.am{border-left:2px solid var(--am-t)}
+.sk-card.en{border-left:2px solid var(--en-t)}
+.sk-card.jm-core{outline:1px solid var(--jm-b)}
+.sk-card.active{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.sk-top{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}
+.sk-name{font-size:13px;font-weight:600;color:var(--txt);line-height:1.3;letter-spacing:-.01em}
+.sk-badges{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end;flex-shrink:0}
+.sk-sig{font-size:11.5px;padding:2px 5px;border-radius:2px;font-family:'Volvo Novum',sans-serif;font-weight:600}
+.sk-sig.ev{background:var(--ev-bg);color:var(--ev-t);border:1px solid var(--ev-brd)}
+.sk-sig.am{background:var(--am-bg);color:var(--am-t);border:1px solid var(--am-brd)}
+.sk-sig.en{background:var(--en-bg);color:var(--en-t);border:1px solid var(--en-brd)}
+.sk-jm{font-size:11px;padding:2px 4px;border-radius:2px;background:var(--jm-s);color:var(--jm);border:1px solid var(--jm-b);font-family:'Volvo Novum',sans-serif;font-weight:600}
+.sk-what{font-size:14px;color:var(--txt2);line-height:1.6}
+.sk-footer{display:flex;align-items:center;justify-content:space-between;padding-top:5px;border-top:1px solid var(--brd)}
+.sk-ai-label{font-size:12.5px;color:var(--txt3);font-family:'Volvo Novum',sans-serif}
+.sk-ai-bar{display:flex;gap:2px;margin-top:2px}
+.sk-ai-seg{width:11px;height:3px;border-radius:1px;background:var(--bg4)}
+.sk-ai-seg.fill.ev{background:var(--ev-t);opacity:.7}
+.sk-ai-seg.fill.am{background:var(--am-t);opacity:.7}
+.sk-ai-seg.fill.en{background:var(--en-t);opacity:.5}
+.sk-okr-tags{display:flex;flex-wrap:wrap;gap:2px}
+.sk-okr{font-size:11.5px;padding:2px 5px;border-radius:2px;font-family:'Volvo Novum',sans-serif;font-weight:600}
+.sk-okr.p{background:var(--okr-ps);color:var(--okr-p);border:1px solid var(--okr-pb)}
+.sk-okr.j{background:var(--okr-js);color:var(--okr-j);border:1px solid var(--okr-jb)}
+.sk-okr.g{background:var(--okr-gs);color:var(--okr-g);border:1px solid var(--okr-gb)}
+.sk-expand{font-size:12.5px;color:var(--txt3);font-family:'Volvo Novum',sans-serif;display:flex;align-items:center;gap:4px;margin-top:2px}
+.sk-expand-arrow{transition:transform .15s}
+.sk-card.active .sk-expand-arrow{transform:rotate(90deg)}
+
+/* RIGHT DRAWER */
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:9998;opacity:0;pointer-events:none;transition:opacity .22s ease}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;width:540px;max-width:95vw;height:100vh;background:var(--bg2);border-left:1px solid var(--brd2);z-index:9999;transform:translateX(102%);transition:transform .26s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;overflow:hidden;will-change:transform}
+.drawer.open{transform:translateX(0)}
+
+.dr-head{background:var(--bg3);padding:16px 20px 14px;border-bottom:1px solid var(--brd);flex-shrink:0}
+.dr-head-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:8px}
+.dr-disc-badge{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;padding:2px 7px;border-radius:3px;border:1px solid;margin-bottom:5px;display:inline-block}
+.dr-name{font-size:18px;font-weight:700;color:var(--txt);letter-spacing:-.03em;line-height:1.2;margin-bottom:4px}
+.dr-badges{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.dr-sig{font-size:12.5px;padding:3px 8px;border-radius:3px;font-family:'Volvo Novum',sans-serif;font-weight:600}
+.dr-sig.ev{background:var(--ev-bg);color:var(--ev-t);border:1px solid var(--ev-brd)}
+.dr-sig.am{background:var(--am-bg);color:var(--am-t);border:1px solid var(--am-brd)}
+.dr-sig.en{background:var(--en-bg);color:var(--en-t);border:1px solid var(--en-brd)}
+.dr-jm-badge{font-size:11.5px;padding:2px 6px;border-radius:3px;background:var(--jm-s);color:var(--jm);border:1px solid var(--jm-b);font-family:'Volvo Novum',sans-serif;font-weight:600}
+.dr-okr{font-size:12.5px;padding:2px 7px;border-radius:3px;font-family:'Volvo Novum',sans-serif;font-weight:600}
+.dr-okr.p{background:var(--okr-ps);color:var(--okr-p);border:1px solid var(--okr-pb)}
+.dr-okr.j{background:var(--okr-js);color:var(--okr-j);border:1px solid var(--okr-jb)}
+.dr-okr.g{background:var(--okr-gs);color:var(--okr-g);border:1px solid var(--okr-gb)}
+.dr-close{background:transparent;border:1px solid var(--brd2);color:var(--txt2);cursor:pointer;width:28px;height:28px;border-radius:50%;font-size:14px;line-height:28px;text-align:center;flex-shrink:0;transition:all .12s}
+.dr-close:hover{background:var(--bg4);color:var(--txt)}
+
+.dr-scroll{flex:1;overflow-y:auto;min-height:0}
+.dr-scroll::-webkit-scrollbar{width:3px}
+.dr-scroll::-webkit-scrollbar-thumb{background:var(--bg4)}
+
+/* DRAWER SECTIONS */
+.dr-section{padding:18px 20px;border-bottom:1px solid var(--brd)}
+.dr-section:last-child{border-bottom:none}
+.dr-sec-label{font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.dr-sec-label.ev{color:var(--ev-t)}.dr-sec-label.am{color:var(--am-t)}.dr-sec-label.en{color:var(--en-t)}
+.dr-sec-label.ai{color:var(--am-t)}.dr-sec-label.seniority{color:var(--lv-midt)}.dr-sec-label.dev{color:var(--en-t)}
+.dr-sec-label::after{content:'';flex:1;height:1px;background:var(--brd)}
+
+/* What section */
+.dr-what{font-size:14px;color:var(--txt2);line-height:1.7}
+
+/* AI day-to-day */
+.dr-ai-box{background:var(--am-bg);border:1px solid var(--am-brd);border-radius:var(--r);padding:13px 15px}
+.dr-ai-before{margin-bottom:12px}
+.dr-ai-lbl{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;color:var(--txt3);margin-bottom:5px}
+.dr-ai-txt{font-size:14px;color:var(--txt2);line-height:1.6}
+.dr-ai-divider{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:12.5px;color:var(--am-t);font-family:'Volvo Novum',sans-serif}
+.dr-ai-divider::before,.dr-ai-divider::after{content:'';flex:1;height:1px;background:var(--am-brd)}
+.dr-ai-lean{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--am-brd)}
+.dr-ai-lean-label{font-size:12.5px;color:var(--txt3);font-family:'Volvo Novum',sans-serif}
+.dr-ai-segs{display:flex;gap:3px}
+.dr-ai-seg{width:14px;height:5px;border-radius:2px;background:var(--bg4)}
+.dr-ai-seg.fill{background:var(--am-t);opacity:.7}
+
+/* Seniority */
+.seniority-levels{display:flex;flex-direction:column;gap:8px}
+.lv-item{padding:11px 13px;border-radius:var(--r);border:1px solid}
+.lv-item.pro{background:rgba(140,100,220,.12);border-color:rgba(140,100,220,.25)}
+.lv-item.sen{background:rgba(60,140,30,.10);border-color:rgba(60,140,30,.22)}
+.lv-item.pri{background:rgba(200,110,60,.10);border-color:rgba(200,110,60,.22)}
+.lv-badge{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;margin-bottom:4px}
+.pro .lv-badge{color:var(--lv-midt)}.sen .lv-badge{color:var(--lv-sent)}.pri .lv-badge{color:var(--lv-prit)}
+.lv-desc{font-size:14px;color:var(--txt2);line-height:1.6}
+
+/* Development actions */
+.dev-actions{display:flex;flex-direction:column;gap:8px}
+.dev-action{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;background:var(--en-bg);border:1px solid var(--en-brd);border-radius:var(--r)}
+.dev-n{font-size:14px;font-weight:700;color:var(--en-t);flex-shrink:0;font-family:'Volvo Novum',sans-serif;min-width:18px}
+.dev-text{font-size:14px;color:var(--txt2);line-height:1.6}
+.dev-text strong{color:var(--txt);font-weight:600}
+
+/* Drawer nav */
+.dr-nav{background:var(--bg2);border-top:1px solid var(--brd);padding:10px 18px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.dr-nav-btn{font-size:13px;padding:4px 12px;border-radius:4px;border:1px solid var(--brd2);background:transparent;color:var(--txt2);cursor:pointer;font-family:'Volvo Novum',sans-serif;transition:all .12s}
+.dr-nav-btn:hover{background:var(--bg4);color:var(--txt)}
+.dr-nav-btn:disabled{opacity:.2;cursor:default}
+.dr-nav-pos{font-size:12.5px;color:var(--txt3);font-family:'Volvo Novum',sans-serif;text-align:center}
+
+@media(max-width:600px){
+  .explainer{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr}
+  .jm-grid{grid-template-columns:1fr}
+  .drawer{width:100vw;max-width:100vw}
+}
+</style>
+<link rel="stylesheet" href="vgds-assets/typefaces.css">
+<link rel="stylesheet" href="vgds-assets/semantic-light.css">
+<script defer src="vgds-assets/vgds-bundle.js"></script>
+</head>
+<body>
+<vcdk-theme-provider theme-id="volvo-light">
+
+<header>
+  <div class="hd-top">
+    <div>
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px"><vcdk-logotype variant="volvo-spread-word-mark" height="18"></vcdk-logotype></div>
+      <div class="hd-eyebrow">DxD Function</div>
+      <div class="hd-title">DxD Function Skills Landscape &amp; Future Signals</div>
+      <div class="hd-sub">Each skill across UX Design, UX Research, and Service Design — mapped to a future signal, OKR, and AI impact level. Designed to be used both by individuals for self-reflection and by managers as a shared calibration standard for evidence-based performance conversations.</div>
+    </div>
+  </div>
+  <div class="hd-controls">
+    <div class="ctrl-label">Signal</div>
+    <vcdk-chips>
+    <vcdk-chip id="sig-ev" selected>Evolves</vcdk-chip>
+    <vcdk-chip id="sig-am" selected>Amplified</vcdk-chip>
+    <vcdk-chip id="sig-en" selected>Enduring</vcdk-chip>
+    </vcdk-chips>
+    <div class="sep"></div>
+    <div class="ctrl-label">OKR</div>
+    <vcdk-chips>
+    <vcdk-chip id="okr-all" selected>All</vcdk-chip>
+    <vcdk-chip id="okr-p">Practices</vcdk-chip>
+    <vcdk-chip id="okr-j">Journey Mgmt</vcdk-chip>
+    <vcdk-chip id="okr-g">Growth</vcdk-chip>
+    </vcdk-chips>
+    <div class="sep"></div>
+    <div class="ctrl-label">Discipline</div>
+    <vcdk-chips>
+    <vcdk-chip id="disc-ge" selected>Generalist</vcdk-chip>
+    <vcdk-chip id="disc-uxd" selected>UX Design</vcdk-chip>
+    <vcdk-chip id="disc-uxr" selected>UX Research</vcdk-chip>
+    <vcdk-chip id="disc-sd" selected>Service Design</vcdk-chip>
+    </vcdk-chips>
+  </div>
+</header>
+
+<div class="explainer">
+  <div class="exp-card ev">
+    <div class="exp-badge">Evolves</div>
+    <div class="exp-title">The skill stays, the practice changes</div>
+    <div class="exp-desc">AI takes significant execution. The human role shifts to directing, curating, and quality-gating. Requires intentional re-skilling, not abandonment.</div>
+  </div>
+  <div class="exp-card am">
+    <div class="exp-badge">Amplified</div>
+    <div class="exp-title">AI makes it more powerful and more expected</div>
+    <div class="exp-desc">More strategically valuable as AI handles execution. Practitioners who combine this skill with AI literacy will operate at a previously senior level.</div>
+  </div>
+  <div class="exp-card en">
+    <div class="exp-badge">Enduring</div>
+    <div class="exp-title">Fundamentally human — AI doesn't change it</div>
+    <div class="exp-desc">Built on presence, trust, judgment, and empathy. AI assists at the periphery only. May increase in value as execution becomes commoditised.</div>
+  </div>
+</div>
+
+<div style="background:rgba(91,143,249,.08);border:1px solid rgba(91,143,249,.2);border-left:3px solid var(--okr-p);padding:12px 24px;font-size:13px;color:var(--txt2);line-height:1.7">
+  <span style="font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;color:var(--okr-p);margin-right:8px">Management calibration tool</span>
+  This landscape is designed to serve two purposes simultaneously. For <strong style="color:var(--txt)">individual designers</strong>: a self-reflection tool before development conversations — what level am I at, what should I focus on, what can I do this week? For <strong style="color:var(--txt)">managers across the DxD Function</strong>: a shared reference standard — ensuring performance conversations across UX Design, UX Research, and Service Design are evidence-based, consistent, and anchored to the same expectations regardless of which manager a designer works with. The chapter / domain matrix works well when both dimensions use the same competence language.
+</div>
+
+<div class="jm-spotlight" id="jm-spotlight">
+  <div class="jm-sh"><div class="jm-dot"></div><div class="jm-title">Journey Management Spotlight · OKR 2 Core Skills</div></div>
+  <div class="jm-sub">The 10 skills most critical to making Journey Management a core Volvo Group capability. Click any to explore.</div>
+  <div class="jm-grid" id="jm-grid"></div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat-cell"><div class="stat-n ev" id="sn-ev">0</div><div class="stat-l">Evolves</div></div>
+  <div class="stat-cell"><div class="stat-n am" id="sn-am">0</div><div class="stat-l">Amplified</div></div>
+  <div class="stat-cell"><div class="stat-n en" id="sn-en">0</div><div class="stat-l">Enduring</div></div>
+</div>
+
+<div class="main" id="main"></div>
+
+<!-- BACKDROP + DRAWER -->
+<div class="drawer-backdrop" id="backdrop" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer">
+  <div class="dr-head">
+    <div class="dr-head-top">
+      <div style="flex:1">
+        <div class="dr-disc-badge" id="dr-disc-badge"></div>
+        <div class="dr-name" id="dr-name"></div>
+        <div class="dr-badges" id="dr-badges"></div>
+      </div>
+      <button class="dr-close" onclick="closeDrawer()">✕</button>
+    </div>
+  </div>
+  <div class="dr-scroll" id="dr-scroll">
+    <div class="dr-section">
+      <div class="dr-sec-label" id="dr-sig-label"></div>
+      <div id="dr-principles" style="margin-top:8px;display:none"></div>
+      <div class="dr-what" id="dr-what"></div>
+    </div>
+    <div class="dr-section">
+      <div class="dr-sec-label ai">How AI changes your day-to-day</div>
+      <div class="dr-ai-box">
+        <div class="dr-ai-before">
+          <div class="dr-ai-lbl">Before AI</div>
+          <div class="dr-ai-txt" id="dr-before"></div>
+        </div>
+        <div class="dr-ai-divider">→ with AI</div>
+        <div>
+          <div class="dr-ai-lbl">After AI</div>
+          <div class="dr-ai-txt" id="dr-after"></div>
+        </div>
+        <div class="dr-ai-lean">
+          <div class="dr-ai-lean-label">AI execution lean</div>
+          <div class="dr-ai-segs" id="dr-ai-segs"></div>
+        </div>
+      </div>
+    </div>
+    <div class="dr-section" id="dr-ai-practice-section" style="background:rgba(176,107,16,.06);border-left:3px solid rgba(176,107,16,.35);padding:12px 16px;margin:0">
+      <div class="dr-sec-label" style="color:var(--hu-t);margin-bottom:8px">What AI-ready looks like in practice</div>
+      <div id="dr-ai-practice-body"></div>
+    </div>
+    <div class="dr-section">
+      <div class="dr-sec-label seniority">Seniority expectations</div>
+      <div class="seniority-levels" id="dr-seniority"></div>
+    </div>
+    <div class="dr-section">
+      <div class="dr-sec-label dev">Development actions</div>
+      <div class="dev-actions" id="dr-dev-actions"></div>
+    </div>
+  </div>
+  <div class="dr-nav">
+    <button class="dr-nav-btn" id="dr-prev" onclick="navSkill(-1)">← Previous</button>
+    <div class="dr-nav-pos" id="dr-nav-pos"></div>
+    <button class="dr-nav-btn" id="dr-next" onclick="navSkill(1)">Next →</button>
+  </div>
+</div>
+
+<script>const DISCIPLINES=[
+{id:`ge`,label:`Generalist`,cls:`ge`,desc:`Applies to all UX roles across Volvo Group`,
+skills:[
+{name:`Critical Thinking`,sig:`am`,aiLean:2,okrs:[`p`,`j`,`g`],jmCore:false,
+what:`As AI generates more output — concepts, copy, research synthesis — the ability to interrogate, challenge, and quality-gate that output becomes the most important skill in the organisation. Senior practitioners will be valued for their judgment over their execution speed.`,
+before:`Spent time gathering and structuring information, reading reports, building your own synthesis to then apply critical judgment to.`,
+after:`AI delivers synthesis and first-pass analysis fast. Your time shifts almost entirely to interrogating the output — asking what's missing, what assumptions are baked in, what the AI cannot know.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Questions assumptions in briefs and research findings. Challenges solutions that don't match the defined problem. Raises concerns constructively in team settings.`},
+{level:`sen`,label:`Senior`,desc:`Has sent back a brief or challenge in the last quarter because the problem was wrong, not just the solution. Can point to a specific decision where they changed the team's direction by presenting evidence that contradicted the initial assumption. Reviews AI output by checking sources, not just reading for plausibility.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Other designers come to them to pressure-test thinking before presenting to stakeholders. Has defined or documented a quality bar for AI-assisted deliverables that the team uses. Has challenged a leadership-level decision in the last 6 months with structured reasoning — and can describe what happened next.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Practice structured critique.</strong> After every AI-generated output (synthesis, concept, copy), write down three specific claims it makes — then interrogate each. What evidence supports it? What alternative interpretation exists? What is it ignoring?`},
+{n:`02`,text:`<strong>Red-team your own work.</strong> Before presenting a recommendation, spend 15 minutes actively arguing against it. What would a sceptical VP say? What data would contradict your conclusion?`},
+{n:`03`,text:`<strong>Read laterally.</strong> Critical thinking is built by exposure to different ways of reasoning. Read one non-design piece per week — philosophy, economics, investigative journalism — and notice the argument structures used.`}
+]},
+{name:`Storytelling`,sig:`am`,aiLean:2,okrs:[`p`,`j`,`g`],jmCore:false,
+what:`AI can draft narratives, but shaping a story that moves stakeholders to act — especially across Volvo's complex organisational landscape — is deeply human. Journey owners who can tell a compelling story with evidence will have outsized governance influence.`,
+before:`Spent significant time structuring presentations, writing briefs, crafting the narrative arc from scratch alongside doing the underlying analysis.`,
+after:`AI drafts the structure and first-pass narrative quickly. Your time shifts to shaping the emotional arc, choosing which evidence to lead with, and calibrating the story to the specific audience and what they need to believe.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Communicates design decisions clearly with supporting rationale. Structures presentations logically. Tailors the level of detail to the audience.`},
+{level:`sen`,label:`Senior`,desc:`Constructs narratives that connect user insight to business outcome. Can adapt the same story for a product team, an engineer, and a VP. Uses evidence to persuade, not just inform.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Shapes the team's narrative at an organisational level. Can present journey KPIs and UX strategy to C-suite. Knows which story to tell to unlock investment and which to tell to create alignment.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Work backwards from the ask.</strong> Before building any presentation, write one sentence: "After this, I want [audience] to [do/believe/decide]." Everything in the story should serve that sentence.`},
+{n:`02`,text:`<strong>Use the "so what" test.</strong> After every insight or slide, ask: "so what?" If you can't answer in one sentence, the story hasn't landed yet. Keep asking until you reach a decision or action.`},
+{n:`03`,text:`<strong>Study non-design communicators.</strong> Watch how journalists, documentary makers, and TED speakers structure a narrative. Notice the specific moment they create tension, introduce evidence, and resolve to a call to action.`}
+]},
+{name:`User Centricity`,sig:`en`,aiLean:1,okrs:[`j`,`g`],jmCore:false,
+what:`AI optimises for patterns in data — it does not feel what it is like to be a truck driver in a Swedish winter. Keeping the human at the centre of every decision, especially when AI output is fast and persuasive, is a discipline that must be actively maintained.`,
+before:`User centricity was the default counter-argument when technology or business constraints pushed back against good UX. You were often the only voice for the user in the room.`,
+after:`AI can surface user data faster, but it also makes it easy to mistake data volume for genuine understanding. The risk of making confident, data-backed decisions that miss the human reality actually increases. Your role is to keep asking "but what does it feel like to be that person?"`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Consistently brings user perspective into design decisions. References research findings in critiques. Advocates for user needs when they conflict with feature requests.`},
+{level:`sen`,label:`Senior`,desc:`Frames all design recommendations in terms of user impact. Challenges product decisions that optimise for metrics at the expense of experience. Connects user insight to business outcome explicitly.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Institutionalises user centricity as a team norm, not a personal value. Builds the processes (research cadences, journey reviews, testing rituals) that make user centricity structural rather than heroic.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Keep a user evidence wall.</strong> Maintain a running document of real quotes and observed behaviours from users. Reference it in every design decision. When AI generates a recommendation, check it against real user evidence.`},
+{n:`02`,text:`<strong>Do one research touch per fortnight.</strong> Whether a 20-minute intercept, a session recording review, or a support ticket audit — never let more than two weeks pass without direct contact with user reality.`},
+{n:`03`,text:`<strong>Name the user in every meeting.</strong> When a discussion drifts to technology, timelines, or business metrics, bring it back with a specific user name or quote. Make the human visible in every room.`}
+]},
+{name:`Workshop Facilitation`,sig:`en`,aiLean:1,okrs:[`p`,`j`],jmCore:false,
+what:`Reading the room, managing power dynamics between VP stakeholders and junior team members, knowing when to let conflict breathe and when to redirect — this is irreducibly human. AI prepares workshops brilliantly but cannot run them.`,
+before:`Spent significant time preparing materials, templates, and exercises. The preparation was often as long as the workshop itself.`,
+after:`AI dramatically reduces preparation time — generating exercises, templates, briefing docs, and synthesis frameworks. Your energy shifts almost entirely to the live human dynamics: facilitation quality, not facilitation preparation.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Facilitates structured exercises within a defined agenda. Keeps sessions on time. Captures outputs accurately and synthesises them after the session.`},
+{level:`sen`,label:`Senior`,desc:`Designs the workshop architecture — which exercises, in what order, to achieve what outcome. Manages energy across a room. Navigates disagreement productively and draws out quieter voices.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Facilitates high-stakes alignment sessions with VP-level stakeholders across brands. Designs the facilitation strategy for complex multi-day workshops. Coaches other facilitators on the team.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Debrief every session.</strong> Within 24 hours of any workshop you facilitate, write three sentences: what worked, what didn't, and what you'd change. Do this every time, without exception.`},
+{n:`02`,text:`<strong>Practice managing silence.</strong> Most facilitators fill silence too quickly. In your next session, count to five before intervening in a quiet moment. Notice what emerges.`},
+{n:`03`,text:`<strong>Volunteer to facilitate outside your comfort zone.</strong> Facilitate a session with stakeholders who have more seniority than you, or where the topic is genuinely contested. Growth happens at the edge of your current confidence level.`}
+]},
+{name:`Collaboration`,sig:`en`,aiLean:1,okrs:[`p`,`g`],jmCore:false,
+what:`Building genuine trust with engineering, product, brand, and commercial teams across Volvo Group's brands is a relational skill. AI can support shared documentation and async work, but the relationship itself is human.`,
+before:`Collaboration required significant investment in relationship-building rituals — recurring meetings, shared tools, explicit communication of decisions and rationale.`,
+after:`AI tools (Copilot, shared docs, async video) reduce the friction of distributed collaboration. The risk is that teams substitute tool adoption for genuine relationship investment. The humans who build real cross-functional trust will have a structural advantage.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Works effectively within their immediate team. Communicates proactively with adjacent roles. Raises dependencies and blockers early rather than waiting until they become problems.`},
+{level:`sen`,label:`Senior`,desc:`Can name three people outside their immediate team they've actively worked with in the last month. Has resolved a cross-team disagreement without escalating to management — can describe the situation and how they navigated it. Product managers and developers seek them out, not just respond when asked.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Has initiated a cross-functional working agreement, shared practice, or knowledge-sharing forum that others now use. Can point to a relationship they built that unlocked something the organisation couldn't do before. Stakeholders outside DxD describe them as a connector, not just a contributor.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Invest in the relationship before you need it.</strong> Identify one engineering lead, one product manager, and one commercial stakeholder you work with. Have one conversation with each this month that isn't about a task.`},
+{n:`02`,text:`<strong>Over-communicate decisions.</strong> Every time you make a design decision that affects another team, write a one-paragraph summary of what you decided and why, and share it proactively — before they ask.`},
+{n:`03`,text:`<strong>Learn the other person's constraints.</strong> Before your next cross-functional project, ask your engineering partner: what would make this harder than it needs to be? Their answer will change how you design.`}
+]},
+{name:`Adaptability`,sig:`am`,aiLean:2,okrs:[`p`,`g`],jmCore:false,
+what:`The pace of AI tool change means designers who resist adopting new workflows will fall behind quickly. Adaptability — willingness to change how you work, which tools you use, what skills you prioritise — becomes more valuable every year.`,
+before:`Adaptability was primarily about navigating organisational change, shifting product priorities, and adjusting to new team structures.`,
+after:`Adaptability now includes a technical dimension — adopting new AI tools, integrating them into workflows, and regularly re-evaluating which skills need to evolve. The pace of required adaptation has accelerated significantly.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Adopts new tools and processes without excessive resistance. Adjusts approach when feedback or context changes. Maintains effectiveness through ambiguity.`},
+{level:`sen`,label:`Senior`,desc:`Proactively identifies where workflows need to change. Adopts AI tools critically — assessing them for genuine value rather than novelty. Helps teammates adapt to change without anxiety.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Shapes the team's adaptation strategy. Decides which new tools and practices to adopt at scale. Models adaptive behaviour publicly — being visibly willing to change their own practice first.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Run a tool audit every quarter.</strong> List every tool in your workflow. For each one: is it still the best option, or are you using it out of habit? Retire at least one thing per quarter and replace it with something better.`},
+{n:`02`,text:`<strong>Spend one hour per week on a new AI tool.</strong> Not to evaluate it for the team — just to understand it. The goal is to maintain a current mental model of what's possible, not to adopt everything you try.`},
+{n:`03`,text:`<strong>Reframe discomfort as signal.</strong> When a new tool or process feels uncomfortable, that's worth examining. Is it resistance to change, or a legitimate concern about quality? Learn to tell the difference in yourself.`}
+]},
+{name:`Organizational Skills`,sig:`ev`,aiLean:4,okrs:[`p`],jmCore:false,
+what:`Scheduling, structuring deliverables, tracking project state — increasingly AI-assisted. The skill evolves toward managing complexity, ambiguity, and cross-brand dependencies at the scale Volvo Group operates.`,
+before:`Significant time spent on administrative execution: scheduling meetings, maintaining trackers, writing status updates, organising files and documentation.`,
+after:`AI handles much of the administrative execution — meeting summaries, status updates, documentation structure. Your organisational skill shifts to designing the system itself: what needs to be tracked, by whom, at what cadence, and how decisions flow.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Manages their own workload effectively. Maintains clear documentation. Communicates project status proactively. Uses shared tools consistently.`},
+{level:`sen`,label:`Senior`,desc:`Designs the organisational system for a project — not just following it. Sets up the rhythm, templates, and decision logs that a team needs to work well together across a complex project.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Designs the operating model for the UX function itself. Defines the cadences, forums, and artefacts that allow a multi-brand design team to operate at scale with minimal overhead.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Document your own system.</strong> Write down how you currently organise your work — tools, cadences, naming conventions. Then identify the two biggest friction points and fix them.`},
+{n:`02`,text:`<strong>Build templates, not one-offs.</strong> Every time you create a document or tracker, ask: could this become a template that saves time next time? Build it reusably from the start.`},
+{n:`03`,text:`<strong>Delegate to AI explicitly.</strong> Identify three recurring tasks — meeting notes, status summaries, documentation updates — and build a workflow where AI handles the first pass. Your job becomes review and judgment, not execution.`}
+]}
+]},
+{id:`uxd`,label:`UX Design`,cls:`uxd`,desc:`Specialist skills for UX Designers across all Volvo Group product surfaces`,
+skills:[
+{name:`Interaction Design`,sig:`am`,aiLean:2,okrs:[`p`,`g`],jmCore:false,
+what:`AI generates UI variants at scale, but defining how a product feels — its pacing, feedback, affordance — remains human judgment. At Volvo's complexity (HMI, XR, embedded systems), interaction intent becomes more strategic as execution is increasingly AI-assisted.`,
+before:`Spent significant time on the execution of interaction patterns — building flows, defining states, documenting transitions in detail.`,
+after:`AI generates interaction variants and documents patterns from component libraries. Your time shifts to defining the intent — what should the experience communicate at each moment — and to making the judgment calls that AI cannot: when to break a pattern, when to prioritise safety over efficiency, when the right interaction is the unexpected one.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Applies established interaction patterns correctly and consistently. Defines states, transitions, and feedback clearly. Understands when a pattern is appropriate and when it needs adapting.`},
+{level:`sen`,label:`Senior`,desc:`Defines interaction intent, not just execution. Makes deliberate choices about pacing, feedback density, and affordance. Can design for non-standard contexts — gloves, high-vibration, low-light, XR — where standard patterns fail.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Sets the interaction design principles for the Volvo design system. Defines what good interaction means for each brand and surface. Coaches the team on the difference between following patterns and owning interaction intent.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Annotate your intent, not just your spec.</strong> For every interaction you design, write one sentence explaining why — not what. "This animation is slow because the action is irreversible and we want the user to pause" is more valuable than a timing spec.`},
+{n:`02`,text:`<strong>Test outside ideal conditions.</strong> Open your prototype on a phone with 50% brightness, wearing a disposable glove, standing up. If you're designing for operators, test in conditions closer to theirs.`},
+{n:`03`,text:`<strong>Study non-digital interaction.</strong> Physical products, industrial controls, and spatial environments offer interaction lessons that screen-first thinking misses. Visit a Volvo truck cab and pay attention to every physical control and what it communicates.`}
+]},
+{name:`Prototyping`,sig:`ev`,aiLean:4,okrs:[`p`],jmCore:false,
+what:`AI generates prototype scaffolding, responsive variants, and flow documentation from briefs. The skill evolves from hand-crafting every screen to directing what gets generated, deciding which variants are worth testing, and maintaining quality standards AI cannot self-impose.`,
+before:`Spent the majority of prototyping time on execution — building screens, wiring flows, creating states, ensuring consistency across a prototype.`,
+after:`AI (Figma Make, Figma AI) generates screen scaffolding and flow connections rapidly. You spend your time on the decisions AI cannot make: which fidelity level is right for this research question, what the prototype needs to prove, and which screens require hand-craft attention because the nuance matters.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Builds prototypes efficiently at the appropriate fidelity for the research question. Uses AI generation for scaffolding and refines manually. Documents prototype scope and limitations clearly.`},
+{level:`sen`,label:`Senior`,desc:`Designs the prototype strategy — what to prototype, at what fidelity, to answer which specific question. Knows when a paper sketch is more valuable than a Figma prototype. Directs AI generation critically.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the team's prototyping standards and when each approach is appropriate. Builds the toolkit (templates, components, AI prompts) that accelerates the team's prototyping capability across brands.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Define your research question before opening Figma.</strong> Write it down: "This prototype needs to answer: ___." If you can't complete that sentence, you're not ready to prototype yet.`},
+{n:`02`,text:`<strong>Practice directing Figma Make with precise briefs.</strong> The quality of AI-generated prototypes is determined by the quality of your brief. Practice writing briefs that specify intent, constraints, and what the prototype must communicate — not just what it must look like.`},
+{n:`03`,text:`<strong>Build a "what we didn't prototype" section.</strong> In every prototype documentation, explicitly note what was descoped and why. This builds the habit of conscious scope decisions rather than unconscious expansion.`}
+]},
+{name:`Information Architecture`,sig:`en`,aiLean:1,okrs:[`p`,`j`],jmCore:true,
+what:`Structural decisions about how content, navigation, and function are organised require understanding of mental models, task flows, and business logic that AI cannot reliably infer. For complex internal tools and journey-spanning experiences, IA is a deep craft skill.`,
+before:`IA work involved significant research into mental models, content audits, card sorting sessions, and tree testing — all executed largely manually.`,
+after:`AI can surface content patterns, generate sitemap options, and process card sort data quickly. But the structural judgment — which mental model to design for, how to balance discoverability against depth, what the right taxonomy is for a fleet manager vs. a dealer — remains irreducibly human.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Organises content and navigation logically based on user research. Understands the difference between task-based and content-based architectures. Uses card sorting and tree testing to validate structural decisions.`},
+{level:`sen`,label:`Senior`,desc:`Designs IA for complex, multi-role systems. Makes explicit tradeoffs between competing mental models. Can design the architecture for a product that serves operators, dealers, and administrators differently without fracturing into separate systems.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the IA strategy for multi-product journeys that span brands and touchpoints. Ensures that the architecture of individual products supports rather than contradicts the broader journey map.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Map the mental models, not just the content.</strong> Before structuring any system, interview 3 users and ask them to describe how they think about the domain in their own words. Design the IA to match their model, not the business's model.`},
+{n:`02`,text:`<strong>Do a tree test before you build.</strong> For any significant navigation structure, run a quick unmoderated tree test with 8–10 users in Maze before committing to the architecture in Figma.`},
+{n:`03`,text:`<strong>Audit an existing Volvo internal tool.</strong> Pick one internal tool with complex navigation and walk through it as if you're a new user. Document every point of confusion. Use it as a live case study for IA decisions.`}
+]},
+{name:`Usability Research`,sig:`am`,aiLean:3,okrs:[`p`,`j`],jmCore:false,
+what:`AI processes session recordings, heatmaps, and click data at a scale no human can match. Designers who add strong usability research to their practice — and can direct AI synthesis toward the right questions — will generate richer, faster insight loops.`,
+before:`Ran usability sessions, watched recordings, manually tagged observations, and spent significant time synthesising findings into reports.`,
+after:`AI transcribes, tags, and surfaces patterns from sessions rapidly. Your time shifts to designing the research questions, moderating live sessions (which AI cannot do), interpreting nuanced findings, and deciding what the data actually means for the design.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Runs moderated and unmoderated usability sessions. Analyses results systematically. Synthesises findings into clear, actionable recommendations.`},
+{level:`sen`,label:`Senior`,desc:`Can describe their last three usability studies: what method they chose and why, how many participants, what the top findings were, and what design changes resulted. Writes discussion guides independently and adapts mid-session when unexpected patterns emerge.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Has established a usability research cadence across a product area — not one-off studies but a rhythm. Can show how research findings from one study informed the next. Other teams consult them on method selection, sample sizing, or synthesis approach.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Watch one session recording per week you didn't run yourself.</strong> The act of observing someone else's session — without the pressure of moderating — sharpens your ability to notice subtle friction patterns.`},
+{n:`02`,text:`<strong>Practice directing Dovetail AI with specific questions.</strong> Instead of letting AI summarise everything, give it a specific question: "What did users do when they couldn't find X?" Compare the AI output to your own read of the same sessions.`},
+{n:`03`,text:`<strong>Connect every finding to a journey step.</strong> Build the habit of tagging every usability observation to a step in the relevant AS-IS journey map. This turns individual findings into cumulative journey evidence over time.`}
+]},
+{name:`User Interface Design`,sig:`ev`,aiLean:4,okrs:[`p`],jmCore:false,
+what:`Generative tools produce UI variants from component libraries in minutes. The skill evolves from pixel-level execution to art direction, design system governance, and brand coherence judgment. Knowing which AI output is right — and why — becomes the core competency.`,
+before:`UI design was primarily execution: composing screens, managing consistency, applying the design system, producing pixel-perfect deliverables.`,
+after:`Figma Make and Figma AI generate screen compositions rapidly from component libraries. Your role shifts to art direction — briefing the generation precisely, evaluating output against brand standards and accessibility requirements, and making the judgment calls about what "right" looks like that no AI can make.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Applies the design system correctly and consistently. Creates well-composed, accessible screens. Provides clear rationale for visual decisions.`},
+{level:`sen`,label:`Senior`,desc:`Art-directs AI generation with precise, opinionated briefs. Makes brand coherence judgments that go beyond component compliance. Identifies when AI output is technically correct but tonally wrong for the context.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines visual quality standards for the team. Governs the design system. Makes the calls about when to extend the system and when to hold the line. Ensures brand differentiation is maintained across all Volvo Group's brands.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Practice art direction, not just evaluation.</strong> When using Figma Make, write a brief that includes emotional intent, brand character, and accessibility constraints — not just component and layout instructions. Compare outputs to ones generated from a vague brief.`},
+{n:`02`,text:`<strong>Build your visual quality vocabulary.</strong> When you look at a screen and something feels wrong, can you name it precisely? Practice identifying the specific problem: hierarchy, rhythm, density, contrast, spatial relationship. Vague feedback ("it doesn't feel right") is not art direction.`},
+{n:`03`,text:`<strong>Study each Volvo brand's visual language deliberately.</strong> Spend an hour per quarter looking at VCE, VT, Buses, and Penta through the lens of UI — what are the visual characters, and how should they translate into digital surfaces differently?`}
+]},
+{name:`User Journey`,sig:`am`,aiLean:2,okrs:[`j`],jmCore:true,
+what:`As Volvo Group moves toward journey-led design management, the ability to map, own, and evolve end-to-end journeys across brands and touchpoints becomes one of the most strategic skills in the function. AI scaffolds journey maps; humans must own and govern them.`,
+before:`Journey mapping was a project-based activity — run during discovery, produced as a deliverable, then largely archived.`,
+after:`AI scaffolds journey maps from research data quickly. The skill shifts entirely toward ownership and governance — maintaining a living AS-IS/TO-BE pair, linking it to evidence from Dovetail, presenting journey performance in One Rhythm, and using the map as a decision-making tool throughout delivery.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Creates clear, research-grounded journey maps. Links observations to specific journey steps. Maintains journey documentation between project phases.`},
+{level:`sen`,label:`Senior`,desc:`Owns an end-to-end journey across multiple touchpoints and teams. Maintains the AS-IS/TO-BE pair as a living governance artifact. Presents journey progress in One Rhythm with confidence.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the journey management framework for Volvo Group. Establishes what a "well-maintained" journey looks like. Assigns and coaches journey owners across brands. Connects journey performance to UX strategy.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Adopt a journey you own.</strong> Identify one end-to-end journey relevant to your current work and commit to maintaining its AS-IS/TO-BE pair. Update it every time you gain new evidence. Treat it as a product, not a document.`},
+{n:`02`,text:`<strong>Link every research finding to a journey step.</strong> Build this as a consistent habit in Dovetail or your research repository. After six months, you'll have a genuinely evidence-linked journey artifact.`},
+{n:`03`,text:`<strong>Present journey status in a team forum.</strong> Volunteer to present the current state of a journey — what's been validated, what's still AS-IS, what the TO-BE vision is — in a team or stakeholder session. Make the journey visible as a living thing.`}
+]},
+{name:`UX Writing`,sig:`ev`,aiLean:4,okrs:[`p`],jmCore:false,
+what:`AI drafts error messages, tooltips, and onboarding copy fluently. The skill evolves from writing to directing — owning voice strategy, reviewing AI output for brand and cultural accuracy, and ensuring microcopy reinforces trust at safety-critical moments.`,
+before:`Spent significant time writing microcopy from scratch — error messages, empty states, tooltips, button labels, onboarding sequences.`,
+after:`Claude and other LLMs generate first-pass microcopy rapidly. Your time shifts to voice strategy (what should this product sound like and why), critical review of AI output for brand alignment and cultural accuracy, and the high-stakes moments where copy determines trust — confirmations, warnings, irreversible actions.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Writes clear, consistent, user-centred microcopy. Understands voice and tone guidelines. Identifies where copy is creating friction and proposes improvements.`},
+{level:`sen`,label:`Senior`,desc:`Defines voice and tone for a product or feature. Reviews and directs AI-generated copy critically. Ensures copy decisions reinforce trust at safety-critical moments in HMI and operator interfaces.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Owns the content design strategy for the design system. Defines the Volvo Group's voice framework — how each brand sounds differently while maintaining Group-level coherence. Governs copy quality across products.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Build a voice reference library.</strong> Collect examples of copy you think is excellent — inside and outside Volvo — and annotate why it works. Use this as a comparison benchmark when reviewing AI-generated output.`},
+{n:`02`,text:`<strong>Rewrite AI copy out loud.</strong> Generate a first-pass error message or empty state with Claude, then read it aloud. Notice what feels wrong. Rewrite it until it sounds like a person speaking to another person in a moment of difficulty.`},
+{n:`03`,text:`<strong>Map copy to emotional states.</strong> For your next feature, map the user's emotional state at each step of the journey. Write microcopy that responds to that emotion — not just the functional state of the system.`}
+]},
+{name:`Data Visualisation`,sig:`ev`,aiLean:4,okrs:[`p`,`j`],jmCore:false,
+what:`AI generates charts and dashboards with increasing capability. The skill evolves toward deciding what story needs to be told, which data surfaces journey step performance, and ensuring visualisations do not mislead.`,
+before:`Spent time building charts and dashboards from scratch — choosing chart types, formatting axes, building interactive filters, ensuring data accuracy.`,
+after:`AI generates visualisation options quickly from data. Your time shifts to the editorial judgment: which data matters for this audience, which chart type communicates the right relationship, and — critically — which visualisations might be technically accurate but visually misleading.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Chooses appropriate chart types for different data relationships. Creates clear, accessible visualisations. Labels and annotates data to support interpretation rather than leaving it to the viewer.`},
+{level:`sen`,label:`Senior`,desc:`Designs the data story — not just the chart. Connects visualisation choices to the decision the audience needs to make. Identifies when a visualisation is misleading even if technically correct.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the UX metrics dashboard strategy for One Rhythm and leadership reporting. Ensures journey KPIs are visualised in a way that makes UX performance visible and credible to business stakeholders.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Read "The Visual Display of Quantitative Information" by Tufte.</strong> It remains the most rigorous thinking on data visualisation available. Even one chapter will sharpen your ability to identify and eliminate chartjunk.`},
+{n:`02`,text:`<strong>For every chart you create, write the conclusion first.</strong> "This chart shows that…" — one sentence. Then ask: does the chart actually communicate that sentence clearly to someone who hasn't seen the data?`},
+{n:`03`,text:`<strong>Audit your team's existing dashboards.</strong> Pick one Amplitude or Tableau dashboard you use regularly. Identify one chart that could be misread and propose a redesign that makes the intended interpretation unambiguous.`}
+]},
+{name:`Technical Understanding`,sig:`am`,aiLean:3,okrs:[`p`],jmCore:false,
+what:`As AI dissolves the boundary between designing and building, technical understanding is no longer a "nice to have" — it's the skill that determines whether a designer can direct AI effectively, evaluate its output, and own the design-to-code pipeline. Designers who understand APIs, component architecture, design tokens, and AI model constraints will lead; those who don't will be limited to producing pictures of interfaces.`,
+before:`Technical understanding primarily meant knowing the constraints of the platform — what was feasible to build in the existing stack, roughly how long things took, and how to communicate design intent to engineers.`,
+after:`Technical understanding now means actively participating in the build. Designers prototype functional components with AI assistance, evaluate AI-generated code for accessibility and performance, own the design token pipeline from Figma to production, and understand AI model constraints well enough to design AI-powered features — not just use AI-powered tools.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Understands front-end architecture and how design decisions affect implementation. Can use AI code generation tools (Copilot, Claude) to prototype simple components and evaluate whether the output is correct, accessible, and aligned with design intent. Communicates design specs in engineering-friendly language.`},
+{level:`sen`,label:`Senior`,desc:`Independently prototypes functional components using AI assistance. Understands the design-to-code pipeline end-to-end — design tokens, component props, CSS variables, production output. Evaluates AI-generated code for accessibility, performance, and maintainability. Actively participates in architecture discussions and can spot where AI output creates technical debt.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the design-to-engineering workflow for their team, including where AI fits and where it doesn't. Understands AI model capabilities well enough to advise on AI-powered product features. Can evaluate technical architecture decisions for their UX implications and acts as a bridge between design system governance and engineering implementation.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Prototype a real component with AI.</strong> Take a component from your current project and build it with Copilot or Claude — HTML, CSS, interaction. Don't aim for production quality. Aim to understand where AI gets it right, where it fails, and what you need to know to fix it.`},
+{n:`02`,text:`<strong>Trace a design token from Figma to production.</strong> Pick one colour or spacing token. Follow it from your Figma file through the design system, into the CSS variables, into the component code, into the browser. Where does the chain break? That's where your team loses design fidelity.`},
+{n:`03`,text:`<strong>Review AI-generated code for accessibility.</strong> Generate a form or navigation component with AI. Then audit it: keyboard navigation, ARIA labels, focus management, colour contrast. Learn to spot the patterns AI gets wrong consistently — this becomes your quality gate.`}
+]}
+]},
+{id:`uxr`,label:`UX Research`,cls:`uxr`,desc:`Specialist skills for UX Researchers generating insight across Volvo Group products and users`,
+skills:[
+{name:`Secondary Research`,sig:`ev`,aiLean:5,okrs:[`p`],jmCore:false,
+what:`Literature reviews, competitor analysis, and desk research are among the most AI-automatable research tasks. The skill evolves to framing the right questions, curating sources critically, and knowing what secondary data cannot tell you.`,
+before:`Spent significant hours searching, reading, and synthesising reports, academic papers, and industry data to build a foundation for primary research.`,
+after:`Claude and Perplexity synthesise secondary research in minutes. The skill shifts almost entirely to knowing what questions to ask, critically evaluating AI-generated summaries for gaps and biases, and identifying what secondary research fundamentally cannot answer — which is often the most important insight.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Conducts systematic secondary research using a range of sources. Synthesises findings clearly. Distinguishes between primary and secondary evidence and knows the limitations of each.`},
+{level:`sen`,label:`Senior`,desc:`Frames the secondary research questions that will be most useful for primary research design. Critically evaluates AI synthesis for gaps, biases, and missing context. Commissions secondary research as a strategic input, not a generic starting point.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines when secondary research is sufficient and when primary research is required. Builds the team's source library and quality standards. Ensures secondary research is connected to journey evidence rather than siloed in project folders.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Practice prompt engineering for research.</strong> Spend time learning to direct Claude and Perplexity with precise, constrained research questions. Compare AI-synthesised output to what you find when you search manually. Build judgment about where AI synthesis is reliable and where it needs verification.`},
+{n:`02`,text:`<strong>Build a source quality framework.</strong> Create a simple tier system for source reliability (academic peer-reviewed / industry analyst / journalist / forum) and apply it consistently when evaluating secondary research — whether AI-generated or manual.`},
+{n:`03`,text:`<strong>End every secondary research session with "what we still don't know."</strong> Write a list of questions that secondary research cannot answer. This list becomes the foundation for your primary research design.`}
+]},
+{name:`Generative Research`,sig:`en`,aiLean:1,okrs:[`j`,`g`],jmCore:false,
+what:`Getting an operator to trust you enough to show how they really work — not how they think you want to see — requires human presence, empathy, and patience AI cannot replicate. This is the research skill AI changes least.`,
+before:`The core of the skill — building rapport, asking the right follow-up question in a live session, noticing hesitation — was always human. The administrative overhead (scheduling, consent, note-taking) was the burden.`,
+after:`AI handles scheduling, consent documentation, transcription, and initial note processing — significantly reducing administrative overhead. The human core of the skill (building trust, asking the non-obvious question, interpreting what isn't said) becomes proportionally more valuable because it's the only part AI doesn't touch.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Conducts semi-structured interviews and contextual inquiry sessions effectively. Builds sufficient rapport to get honest answers. Tags observations accurately for synthesis.`},
+{level:`sen`,label:`Senior`,desc:`Designs the generative research approach for a project — method, recruitment, guide design, synthesis framework. Conducts high-stakes interviews with senior stakeholders or hard-to-reach participants. Coaches others on interview technique.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the generative research strategy for the team. Builds and maintains the participant panel. Ensures generative research is continuous rather than project-triggered. Connects generative insight to the AS-IS journey artifact systematically.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Practice the five-second pause.</strong> In your next research session, after a participant finishes answering, wait five seconds before speaking. The follow-up thought they share in that silence is often the most honest and useful thing they say.`},
+{n:`02`,text:`<strong>Interview someone outside your usual participant profile.</strong> If you normally research operators, interview a dealer. If you normally research experienced users, find a first-time user. The contrast will sharpen your assumptions.`},
+{n:`03`,text:`<strong>Record yourself facilitating.</strong> Listen back to one of your own sessions. Notice where you interrupted, where you led the witness, where your question assumed the answer. Everyone who does this finds something to fix.`}
+]},
+{name:`Evaluative Research`,sig:`am`,aiLean:3,okrs:[`p`,`j`],jmCore:false,
+what:`AI processes usability sessions, identifies friction patterns, and surfaces statistical significance at scale. Researchers who combine strong evaluative design with AI synthesis will run more frequent, higher-quality cycles.`,
+before:`Evaluative research involved significant manual processing — watching recordings, tagging observations, counting task success rates, writing synthesis reports.`,
+after:`Dovetail and AI tools process session recordings, identify recurring friction patterns, and surface quantitative metrics rapidly. You spend your time on study design (which questions to ask and how to structure the test), live moderation (which AI cannot do), and the interpretive judgment about what findings actually mean for the journey.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Designs and runs evaluative studies using Maze or UserTesting. Analyses results systematically. Links findings to specific design decisions with clear recommendations.`},
+{level:`sen`,label:`Senior`,desc:`Designs the evaluative research strategy across a product lifecycle. Determines when to use moderated vs. unmoderated methods. Connects evaluative findings to journey step performance and design system decisions.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the evaluative research programme for the team — cadence, methods, quality standards. Builds the connection between usability metrics and the journey KPIs reported in One Rhythm.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Pre-register your hypotheses.</strong> Before every evaluative study, write down what you expect to find and why. Comparing predictions to actual results is one of the fastest ways to improve both your research design and your product intuition.`},
+{n:`02`,text:`<strong>Use AI to scale your synthesis — then verify by hand.</strong> After Dovetail or Claude synthesises a set of sessions, re-read two or three raw session transcripts yourself. Notice what the AI found that you missed, and what you found that the AI missed.`},
+{n:`03`,text:`<strong>Build a friction map for one existing product.</strong> Pick a Volvo product you have access to and run a quick unmoderated Maze test with five tasks. Map the friction points to journey steps. This becomes a live case study for your evaluative research practice.`}
+]},
+{name:`Summative Research`,sig:`ev`,aiLean:4,okrs:[`p`,`j`],jmCore:false,
+what:`Large-scale data processing, survey analysis, and NPS synthesis are increasingly AI-assisted. The skill evolves toward owning the narrative — what the numbers mean for the journey — and communicating findings in ways that create action.`,
+before:`Summative research involved significant time in data processing — cleaning survey responses, running statistical analysis, building charts, writing reports.`,
+after:`AI handles data processing, statistical analysis, and chart generation. Your time shifts to the decisions that require judgment: what to measure in the first place, how to design surveys that generate meaningful data rather than vanity metrics, and how to tell the story of the numbers in a way that changes decisions.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Designs and analyses surveys and benchmark studies. Interprets statistical significance correctly. Presents findings clearly with appropriate caveats about what the data can and cannot claim.`},
+{level:`sen`,label:`Senior`,desc:`Designs the measurement framework for a product or journey — which metrics, at what cadence, using which instruments. Connects summative data to qualitative insight. Presents findings to stakeholders in a way that drives decisions.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Owns the UX measurement strategy for Volvo Group. Defines the KPIs that matter — and fights for them in One Rhythm and leadership forums. Connects summative research to the journey performance layer visible to leadership.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Audit an existing survey for leading questions.</strong> Take any survey currently in use at Volvo and identify the three questions most likely to produce biased responses. Rewrite them in neutral language. This builds your summative research design instinct faster than any course.`},
+{n:`02`,text:`<strong>Practice presenting numbers as decisions.</strong> Take any data set you currently have and practice presenting it to a colleague as: "Based on this data, here's the one thing I recommend we change, and here's why." Not a data dump — a decision recommendation.`},
+{n:`03`,text:`<strong>Connect one metric to a journey step.</strong> Pick one UX metric you're currently tracking — task success rate, NPS, time-on-task — and tag it to a specific step in a journey map. Then ask: what would improvement in this metric mean for the journey? What would it not tell you?`}
+]},
+{name:`Research Design (Scope)`,sig:`am`,aiLean:2,okrs:[`p`,`j`],jmCore:false,
+what:`Designing a study that answers the right question is a strategic skill. As AI makes execution faster, good research design increases in value. Getting scope right determines whether six weeks produces genuine journey insight or noise.`,
+before:`Research design involved defining the question, choosing the method, scoping the study, recruiting participants, and preparing materials — all as part of the same project phase.`,
+after:`AI accelerates the execution side (guide drafts, screener questions, synthesis frameworks) dramatically. The upstream work — deciding what question to ask and whether the proposed method will actually answer it — becomes proportionally more valuable. A poorly scoped study is now faster and therefore more expensively wrong.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Scopes research studies clearly and appropriately. Chooses methods that match the research question. Identifies out-of-scope questions and flags them for future studies.`},
+{level:`sen`,label:`Senior`,desc:`Designs research that answers multiple questions efficiently. Challenges poorly scoped requests and reframes them into researchable questions. Builds the research roadmap for a product or journey area.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the research strategy — what questions the team will and won't investigate, in what order, using which methods. Ensures research scope serves the journey evidence needs rather than just the immediate project request.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Write the research question in one sentence before anything else.</strong> "This study will answer: ___." If you can't write that sentence, the scope isn't defined yet. Share it with your stakeholder before designing anything else.`},
+{n:`02`,text:`<strong>Practice the "method fit" challenge.</strong> For your next research request, list three possible methods that could answer the question and write down the specific limitations of each. Then choose the one with the best tradeoff for your constraints.`},
+{n:`03`,text:`<strong>Review a past study's scope against its outcomes.</strong> Pick a completed research study and ask: did the study we ran actually answer the question we scoped? What did we learn that we didn't expect? What question did we fail to answer? Use this retrospective to sharpen your scoping judgment.`}
+]},
+{name:`Research Ops`,sig:`ev`,aiLean:4,okrs:[`p`],jmCore:false,
+what:`Recruiting, scheduling, consent management, repository maintenance — much of this is being automated. The skill evolves toward designing the research operations system itself across Volvo Group's brands.`,
+before:`Research Ops was primarily execution: managing participant lists, coordinating schedules, maintaining consent records, organising the research repository, producing report templates.`,
+after:`AI tools handle scheduling, consent documentation, transcription, tagging, and initial repository organisation. The skill shifts to designing the system: which tools, what taxonomy, how insight flows from study to journey artifact to roadmap across Volvo Group's multiple brands — and how to make the system self-maintaining rather than dependent on one person.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Manages the operational aspects of their own research studies efficiently. Maintains clean documentation. Uses shared tools and follows established conventions.`},
+{level:`sen`,label:`Senior`,desc:`Designs and maintains the research operations infrastructure for their team or brand. Defines taxonomy, naming conventions, and repository structure. Builds participant panels and recruitment pipelines.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Designs the Research Ops strategy for Volvo Group — how research flows across Volvo Group's multiple brands, how findings link to journey artifacts, and what infrastructure enables continuous insight rather than project-triggered research.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Document your current research ops system.</strong> Draw a map of how a research insight currently travels from observation to design decision. Count how many manual steps there are. Identify the three most automatable and build that automation.`},
+{n:`02`,text:`<strong>Audit your research repository.</strong> Can a colleague find a relevant past study in under three minutes without asking you? If not, your repository needs a better taxonomy. Redesign it and test it with a colleague.`},
+{n:`03`,text:`<strong>Build a participant panel, even a small one.</strong> Identify 15–20 real Volvo users (operators, dealers, or internal users) who have agreed to be contacted for future research. This single investment will pay dividends for every study you run for the next year.`}
+]},
+{name:`Packaging Data`,sig:`ev`,aiLean:5,okrs:[`p`],jmCore:false,
+what:`Formatting, structuring, and presenting research data is among the most directly AI-assisted tasks in the toolkit. The skill evolves toward directing the output — deciding what belongs in a report, what gets cut, and how findings are framed for different audiences.`,
+before:`Spent significant time building research reports from scratch — structuring findings, creating visualisations, writing executive summaries, formatting presentations.`,
+after:`Claude generates well-structured research reports from notes or transcripts rapidly. The skill shifts to editorial judgment: which insights make the cut, how the story is framed for a product team vs. a VP, and what level of nuance is appropriate for each audience.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Produces clear, well-structured research reports. Adapts the level of detail and language for different audiences. Uses AI as a first-draft tool and edits critically.`},
+{level:`sen`,label:`Senior`,desc:`Designs the packaging strategy — which format, which audience, which key messages to lead with. Produces executive summaries that create action. Knows when to present raw insight and when to translate it into a recommendation.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the team's research communication standards. Ensures insights are packaged in a way that feeds decision-making forums rather than sitting in a repository. Builds templates and workflows that make packaging faster and more consistent across researchers.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Write the three-sentence summary first.</strong> Before building any research report, write three sentences: the most important finding, its implication for the product, and the recommended action. Build the rest of the report to support those three sentences.`},
+{n:`02`,text:`<strong>Practice writing for a decision-maker who has 90 seconds.</strong> Take your last research report and rewrite the executive summary in under 150 words. Then have a non-designer read it and tell you what they understand the recommendation to be.`},
+{n:`03`,text:`<strong>Build audience profiles for your stakeholders.</strong> For each key stakeholder who receives research outputs, write one paragraph about what they care about, what they're skeptical of, and what would make them act on research findings. Tailor every deliverable to these profiles.`}
+]},
+{name:`Defining UX Metrics`,sig:`am`,aiLean:2,okrs:[`p`,`j`],jmCore:true,
+what:`As data becomes more abundant, the ability to define the right metrics — the ones that genuinely signal whether the journey is working for users — becomes more valuable. Journey KPIs presented at the start of each One Rhythm 10-week increment must be defined by humans who understand what good looks like.`,
+before:`Defining UX metrics was often an afterthought — metrics were chosen from what was easy to track, not from what genuinely mattered.`,
+after:`AI can suggest metrics, pull data, and generate dashboards rapidly. The strategic question — which three metrics would tell us whether this journey is actually working for users — remains human. As data volume increases, the skill of choosing the right metrics becomes more powerful, not less.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Identifies appropriate UX metrics for a product or feature. Understands the difference between vanity metrics and actionable metrics. Links metrics to user tasks and journey steps.`},
+{level:`sen`,label:`Senior`,desc:`Designs the measurement framework for a journey area. Defines leading and lagging indicators. Connects UX metrics to business outcomes in language that leadership understands and values.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Owns the UX measurement strategy for Volvo Group. Defines the metrics that appear in One Rhythm alongside business KPIs. Fights for the metrics that matter — even when they're hard to track — and phases out metrics that create false confidence.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Challenge every metric with "so what if it improves?"</strong> For any metric you currently track, ask: if this number improved by 20%, what decision would we make differently? If the answer is "nothing changes," the metric isn't actionable. Replace it.`},
+{n:`02`,text:`<strong>Map your metrics to journey steps.</strong> Take your current set of product metrics and place each one on the relevant step in a journey map. Are there journey steps with no metrics? Are there metrics that don't correspond to any journey step? Both are diagnostic signals.`},
+{n:`03`,text:`<strong>Study how other disciplines define leading indicators.</strong> Finance uses forward-looking signals (pipeline, order intake) as well as lagging ones (revenue). Healthcare uses early warning metrics. What would a "leading indicator" for UX quality look like in a Volvo product?`}
+]},
+{name:`Stakeholder Engagement`,sig:`en`,aiLean:1,okrs:[`p`,`j`],jmCore:true,
+what:`Presenting research to a VP who doesn't want to hear that their product has a fundamental problem requires diplomatic courage and relationship intelligence that is irreducibly human. At Volvo's scale, this is a career-defining skill for researchers.`,
+before:`Stakeholder engagement was always primarily relational — building credibility, managing expectations, navigating resistance to findings that created discomfort.`,
+after:`AI does not change this skill in any fundamental way. It can help prepare presentations and briefing documents, but the moment you walk into a room and present findings that challenge someone's assumptions, the skill is entirely human. As AI accelerates design and research execution, the ability to translate findings into decisions through relationships becomes proportionally more valuable.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Communicates research findings clearly to product and design stakeholders. Manages expectations about research scope and timelines. Responds to pushback on findings with evidence rather than capitulation.`},
+{level:`sen`,label:`Senior`,desc:`Builds credibility with senior stakeholders across disciplines. Presents difficult findings diplomatically without softening the message. Adapts communication style to the political dynamics of each situation.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Manages stakeholder relationships at VP and C-suite level. Creates the conditions for research to influence strategy, not just execution. Navigates the complex multi-brand politics of Volvo Group with the confidence of someone who has built relationships across all Volvo Group's multiple brands.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Identify your three most difficult stakeholders and invest in them.</strong> Find one thing you genuinely have in common with each person — a shared frustration, a shared aspiration — and lead with that the next time you present to them. Credibility is built in small moments, not big presentations.`},
+{n:`02`,text:`<strong>Practice "findings plus implication" framing.</strong> Never present a finding without immediately following it with its implication for a decision. "53% of users failed this task" is a finding. "This means we should simplify the flow before launch, which will reduce support contacts by an estimated 30%" is a finding plus implication. The second version is actionable.`},
+{n:`03`,text:`<strong>Debrief after every stakeholder presentation.</strong> Write down: what landed, what didn't, and what you'd change. Over time, this becomes a personalised stakeholder communication playbook that makes every future interaction more effective.`}
+]}
+]},
+{id:`sd`,label:`Service Design`,cls:`sd`,desc:`Specialist skills for Service Designers shaping end-to-end experiences across Volvo Group touchpoints`,
+skills:[
+{name:`Stakeholder Management`,sig:`en`,aiLean:1,okrs:[`p`,`j`],jmCore:true,
+what:`Orchestrating alignment across product, commercial, operations, legal, and brand teams — often across multiple Volvo Group divisions — requires political intelligence and trust-building no AI tool replaces.`,
+before:`Stakeholder management was always relationship-intensive — identifying who needed to be involved, building coalitions, managing resistance, navigating competing priorities.`,
+after:`AI can help prepare stakeholder maps, communication plans, and alignment documentation. The actual work — building trust, reading the room, knowing when to push and when to wait — remains entirely human. The complexity of Volvo Group's multi-brand stakeholder landscape makes this one of the most demanding expressions of this skill in any organisation.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Maintains effective working relationships with immediate project stakeholders. Communicates decisions and their rationale proactively. Escalates conflicts appropriately and early.`},
+{level:`sen`,label:`Senior`,desc:`Manages complex stakeholder landscapes across disciplines and seniority levels. Builds coalitions around a shared journey vision. Navigates resistance to design decisions with evidence and patience.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Manages VP-level stakeholders across Volvo Group's Group brands. Builds the relationships that make Journey Management a cross-brand governance capability rather than a single-team practice. Acts as a political navigator for the UX function.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Build a stakeholder map for every major project.</strong> Not just "who is involved" but "what do they want, what are they afraid of, and what would make them a champion for this work?" Update it as the project evolves.`},
+{n:`02`,text:`<strong>Find the informal influencers.</strong> In every organisation, there are people who aren't in the room but who shape the opinion of those who are. Identify one informal influencer per project and invest in that relationship before the formal decisions happen.`},
+{n:`03`,text:`<strong>Practice the pre-meeting.</strong> Before any high-stakes stakeholder presentation, have a one-to-one conversation with the most influential or most resistant person in the room. Address their concern directly and privately. Don't let the first time they hear a difficult message be in a group setting.`}
+]},
+{name:`Service Blueprinting`,sig:`ev`,aiLean:3,okrs:[`p`,`j`],jmCore:true,
+what:`AI scaffolds blueprint templates and populates swim lanes from process documentation. The skill evolves toward owning the strategic logic — what belongs in the blueprint, where backstage friction causes frontstage pain.`,
+before:`Service blueprinting was execution-intensive — building swim lanes, mapping backstage processes, populating each step with evidence, maintaining the document through changes.`,
+after:`AI scaffolds blueprint structures from process descriptions and interview notes rapidly. The skill shifts to the strategic layer: which backstage processes most directly cause the frontstage experiences users are complaining about, and how to use the blueprint as a prioritisation tool rather than just a documentation tool.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Creates clear, accurate service blueprints from research and process documentation. Maintains blueprints through project changes. Links frontstage experience to backstage enabling processes.`},
+{level:`sen`,label:`Senior`,desc:`Uses the service blueprint as a strategic tool — identifying the backstage failures that are causing the most significant frontstage pain. Facilitates cross-functional blueprint workshops with engineering, operations, and product teams.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the blueprinting approach for Volvo Group journeys. Establishes how service blueprints connect to the journey artifact governance model. Ensures blueprints are living documents maintained by journey owners, not project deliverables archived on completion.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Blueprint something that already exists.</strong> Pick a Volvo customer or dealer process you know well and blueprint it from scratch without a template. The discipline of deciding what belongs in each swim lane builds judgment faster than filling in a pre-built structure.`},
+{n:`02`,text:`<strong>Focus on the line of visibility.</strong> In your next blueprint session, spend disproportionate time at the boundary between frontstage and backstage. That's where the most actionable design interventions live — the backstage changes that directly improve frontstage experience.`},
+{n:`03`,text:`<strong>Run a "failure modes" session on an existing blueprint.</strong> Take any service blueprint and walk through it asking: at this step, what could go wrong, and when it does, what does the user experience? This turns the blueprint from a happy-path document into a risk and improvement tool.`}
+]},
+{name:`Experience Journey`,sig:`am`,aiLean:2,okrs:[`j`],jmCore:true,
+what:`As Volvo Group moves toward journey-led design management, service designers who can own and evolve complete end-to-end journeys across all touchpoints simultaneously will have the most strategic influence in the organisation.`,
+before:`Experience journey work was primarily project-based — mapping journeys during discovery, producing deliverables, then moving on. Ongoing journey ownership was rare.`,
+after:`AI scaffolds journey maps quickly from research data. The skill shifts almost entirely to journey ownership and governance — maintaining a living AS-IS/TO-BE pair, ensuring it's evidence-linked, presenting journey performance in One Rhythm, and using the map as a live decision-making tool that connects design work to business outcomes.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Creates clear, evidence-linked journey maps. Maintains journey documentation between project phases. Links design decisions to specific journey steps.`},
+{level:`sen`,label:`Senior`,desc:`Owns one or more end-to-end journeys as a living governance artifact. Maintains AS-IS/TO-BE maps with current evidence. Presents journey status and performance at team and stakeholder forums.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the journey management framework for Volvo Group. Assigns and coaches journey owners. Connects journey performance to the UX metrics reported at the start of each One Rhythm planning increment. Ensures journey ownership is an organisational capability, not a heroic individual act.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Own a journey end-to-end, including the parts that aren't "design."</strong> Pick one journey and commit to understanding every step — including the ones handled by operations, logistics, or customer service. The most valuable journey insight often lives in the parts designers don't own.`},
+{n:`02`,text:`<strong>Present your journey to a non-designer monthly.</strong> A product manager, an engineer, or a commercial lead. Use their questions to identify where the journey artifact needs more evidence, more clarity, or more connection to business outcomes.`},
+{n:`03`,text:`<strong>Build a journey performance review into your calendar.</strong> Set a recurring monthly slot to review your journey's performance data — analytics, NPS, support tickets — and update the journey artifact with what you find. Make journey ownership a rhythm, not a reaction.`}
+]},
+{name:`Cross-Channel Strategy`,sig:`am`,aiLean:2,okrs:[`j`],jmCore:true,
+what:`Designing coherent experiences across truck cab HMI, dealer portal, mobile app, public website, and XR simultaneously — while maintaining brand distinctiveness — is a systems challenge that grows more complex as the channel landscape expands.`,
+before:`Cross-channel strategy was primarily about ensuring consistency — making sure the same information was available across channels, that visual language was coherent, and that users could move between channels without confusion.`,
+after:`As new channels emerge (XR, connected services, AI-driven interfaces) the challenge becomes more complex. AI can audit channel consistency quickly, but the strategic judgment about which channels serve which moments in a journey — and how they relate to each other — requires deep human understanding of both user context and organisational capability.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Designs experiences that are coherent across two or three channels. Identifies inconsistencies between channels and proposes solutions. Understands the different user contexts and constraints of each channel.`},
+{level:`sen`,label:`Senior`,desc:`Designs the cross-channel strategy for a journey area — which channels serve which moments, how users move between them, and where channel handoffs create friction. Aligns cross-channel decisions with the design system and journey map.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the cross-channel design principles for Volvo Group. Navigates the tension between brand differentiation across Volvo Group's multiple brands and coherent group-level experience. Anticipates new channels (XR, AI interfaces, connected cab) and builds strategy ahead of product decisions.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Walk a Volvo journey across every channel it touches.</strong> Start as a prospect on the public website, progress to a dealer interaction, then to the in-vehicle experience, then to a service interaction. Document every channel transition. The friction points are where your cross-channel strategy needs investment.`},
+{n:`02`,text:`<strong>Map channel to context, not just content.</strong> For one journey, map each step to the specific context in which it happens — location, device, cognitive load, emotional state. Then ask: is the channel we're using the right one for this context? Often it isn't.`},
+{n:`03`,text:`<strong>Study XR interaction patterns deliberately.</strong> Spend time with Apple Vision Pro, Meta Quest, or AR tools available to you. Not to evaluate them for Volvo — to understand the interaction language of spatial computing. The cab-as-interface opportunity at Volvo is real and someone needs to be ready for it.`}
+]},
+{name:`Systemic Design`,sig:`am`,aiLean:1,okrs:[`j`],jmCore:true,
+what:`Thinking at the level of systems — how interventions in one part of the Volvo ecosystem affect adjacent parts — is a high-order skill AI cannot replicate. As digital and physical touchpoints multiply, this becomes the rarest and most valuable capability.`,
+before:`Systemic thinking was often a reactive skill — designers noticed system-level problems when they appeared as design conflicts, dependencies, or unintended consequences.`,
+after:`AI can surface patterns and dependencies in complex data, but the cognitive act of holding an entire system in mind — understanding how a change in the dealer portal affects the operator experience three steps downstream, or how a new XR interface changes the nature of in-cab interaction — remains irreducibly human.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Notices when a design decision has implications beyond the immediate screen or feature. Raises dependencies and system-level risks in design critiques and planning sessions.`},
+{level:`sen`,label:`Senior`,desc:`Maps systems proactively — understanding how products, services, and touchpoints interact before problems emerge. Designs interventions that account for second-order effects. Communicates system-level thinking in Architecture forums.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Operates at the level of the Volvo Group ecosystem — understanding how design decisions in one brand affect adjacent brands, how digital touchpoints interact with physical products, and how the system as a whole creates or destroys user value.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Build a system map for something you're currently designing.</strong> Not a journey map or a service blueprint — a map of every system, product, team, and dependency that your design decision touches. Identify one second-order effect you hadn't considered.`},
+{n:`02`,text:`<strong>Read "Thinking in Systems" by Donella Meadows.</strong> It's the clearest framework available for understanding complex adaptive systems. Even the first three chapters will change how you look at product ecosystems.`},
+{n:`03`,text:`<strong>Find the leverage points.</strong> In any system you're working within, identify the three places where a small change would have the largest downstream effect. These are your highest-value design interventions. Systemic designers spend their time here, not at the leaf nodes.`}
+]},
+{name:`Change Management`,sig:`en`,aiLean:1,okrs:[`p`,`g`],jmCore:false,
+what:`Launching a new dealer portal or internal configurator to 10,000 users across 50 countries requires human change management. AI-driven change actually increases the need for this skill, not reduces it.`,
+before:`Change management was always about human adoption — communication, training, resistance handling, and sustained support through the transition period.`,
+after:`As AI tools accelerate the pace of product change, the frequency of change management requirements increases significantly. Users who are already adapting to AI-assisted workflows have less cognitive bandwidth for additional change. The skill becomes more demanding, not less.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Supports change management activities for product launches — contributing to communication materials, training content, and user support. Monitors adoption signals and escalates concerns.`},
+{level:`sen`,label:`Senior`,desc:`Designs the change management strategy for a product launch. Identifies resistance patterns early and addresses them proactively. Builds the communication and training approach that drives genuine adoption rather than grudging compliance.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Leads change management for large-scale Volvo Group product rollouts. Navigates the complexity of deploying new tools across Volvo Group's multiple brands, multiple regions, and diverse user populations. Connects change management strategy to UX maturity building.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Treat every internal tool launch as a product launch.</strong> Write a go-to-market plan with communication strategy, training approach, and adoption metrics — even for small-scale releases. The discipline of planning builds change management instinct.`},
+{n:`02`,text:`<strong>Interview resistors, not just adopters.</strong> When a product launches and some users resist adopting it, resist the temptation to dismiss their concerns. Interview them. Their resistance almost always reveals a legitimate unmet need or a genuine design problem.`},
+{n:`03`,text:`<strong>Build a 90-day adoption plan for your next launch.</strong> Day 1–30: awareness and access. Day 31–60: skill building and reinforcement. Day 61–90: habit formation and advocacy. Most launches plan for day 1 and ignore everything after.`}
+]},
+{name:`Business Design`,sig:`am`,aiLean:2,okrs:[`j`],jmCore:true,
+what:`Connecting service design decisions to business model implications is increasingly expected at senior levels. As AI makes execution faster, the ability to operate at the intersection of design and business strategy is what earns UX a seat at the strategy table.`,
+before:`Business design thinking was an advanced capability most service designers developed late in their career, often after exposure to strategy or commercial roles.`,
+after:`AI can model business scenarios, generate business model canvases, and surface financial implications of design decisions quickly. This lowers the barrier to entry for business design thinking. Senior service designers who can use AI to do the modelling while they own the strategic judgment will operate at an entirely new level of influence.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Understands the basic business model of the products they design for. Can articulate how design decisions affect cost, revenue, and user adoption. Raises business implications in design critiques.`},
+{level:`sen`,label:`Senior`,desc:`Designs services with business model viability as a primary constraint. Can map a design decision to its P&L implications at a high level. Participates credibly in commercial and strategic planning conversations.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Connects UX strategy to business strategy at the Volvo Group level. Can model the business impact of journey improvements. Presents UX investment cases in commercial language that leadership understands and acts on.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Learn to read a P&L.</strong> Ask your finance business partner to walk you through the P&L for one of the products you design for. Understanding where revenue comes from and where costs accumulate will transform how you prioritise design decisions.`},
+{n:`02`,text:`<strong>For every design recommendation, add a business implication.</strong> "We should simplify this flow" becomes "We should simplify this flow, which we estimate will reduce support contacts by 15% and improve dealer conversion by an estimated 8%." The numbers don't need to be precise — the discipline of thinking in business impact matters.`},
+{n:`03`,text:`<strong>Use Claude to run business model scenarios.</strong> For a feature you're designing, ask Claude to model three different business model approaches and their implications. Then critically evaluate the output against your actual knowledge of the Volvo context. This builds business design fluency faster than any classroom.`}
+]},
+{name:`Synthesis`,sig:`ev`,aiLean:4,okrs:[`p`,`j`],jmCore:false,
+what:`AI identifies patterns across large qualitative datasets rapidly. The skill evolves from doing the synthesis to directing it — framing the question, evaluating AI-generated themes critically, and making the interpretive leap from data to meaning.`,
+before:`Synthesis was one of the most time-consuming and cognitively demanding parts of the research and service design process — manually clustering insights, finding patterns, building frameworks.`,
+after:`Dovetail and Claude synthesise large qualitative datasets quickly. The skill shifts to the upstream and downstream work: asking the precise synthesis question that will yield useful output, critically evaluating AI-generated themes for what's missing or oversimplified, and making the interpretive judgment about what the patterns mean for the design or journey.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Synthesises research findings into clear themes and insights. Uses AI synthesis tools effectively and reviews output critically. Connects synthesis to design recommendations.`},
+{level:`sen`,label:`Senior`,desc:`Designs the synthesis approach for a project — what question to ask of the data, which framework to use, how to structure findings for different audiences. Identifies what AI synthesis is missing and fills the gap with human judgment.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Defines the synthesis standards for the team. Ensures synthesis connects research findings to journey evidence systematically. Builds the frameworks and templates that make team synthesis more consistent and more valuable over time.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Give AI a precise synthesis question, not an open prompt.</strong> Instead of "synthesise these interview notes," try "across these interviews, what do users most consistently struggle with at the point of [specific task], and what do they say they actually need?" The precision of your question determines the usefulness of the output.`},
+{n:`02`,text:`<strong>Always read the raw material after AI synthesis.</strong> After Dovetail or Claude generates themes, re-read at least 20% of the raw quotes or observations. Every time, you'll find something the AI didn't surface. Build this as a non-negotiable quality check.`},
+{n:`03`,text:`<strong>Practice "so what" synthesis.</strong> After any synthesis, push one level further: not just "users struggle with X" but "users struggle with X because Y, which means the design should Z." The interpretive leap is the part AI does least well and the part that creates the most design value.`}
+]},
+{name:`Advanced Facilitation`,sig:`en`,aiLean:1,okrs:[`p`,`g`],jmCore:false,
+what:`Running a complex co-design session with operators, engineers, and brand directors in the same room — managing power, energy, and creative tension — is high-craft facilitation as organisational intervention.`,
+before:`Advanced facilitation required significant preparation and significant in-the-moment judgment. The preparation overhead was the largest time cost.`,
+after:`AI dramatically reduces preparation time — generating exercises, briefing materials, synthesis frameworks, and documentation templates. The live facilitation skill — managing the human dynamics in the room — becomes proportionally more valuable because it's the part that remains entirely human.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Facilitates structured co-design and synthesis workshops effectively. Manages time and energy across a session. Handles common facilitation challenges (dominant voices, tangents, conflict) without escalating.`},
+{level:`sen`,label:`Senior`,desc:`Facilitates high-complexity sessions with diverse, senior, or politically charged groups. Designs workshops as organisational interventions — achieving alignment, not just outputs. Coaches others on facilitation technique.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Facilitates at the level of organisational change — sessions that shift how Volvo Group makes decisions, not just sessions that produce documents. Designs the facilitation architecture for multi-day alignment events across brands.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Study group dynamics as deliberately as you study design.</strong> Read "Facilitator's Guide to Participatory Decision-Making" by Kaner. The frameworks for managing divergence, groan zones, and convergence are as applicable to cross-brand UX sessions as they are to any organisational change process.`},
+{n:`02`,text:`<strong>Design for power, not just participation.</strong> In your next high-stakes workshop, map the power dynamics in the room before the session. Who has formal authority? Who has informal influence? Who will stay quiet unless explicitly invited? Design your exercises and facilitation moves to account for all of these.`},
+{n:`03`,text:`<strong>Facilitate something genuinely difficult.</strong> Volunteer to facilitate a session where there is real disagreement — not a comfortable alignment session. Growth in facilitation happens in proportion to the difficulty of the situation you've navigated.`}
+]},
+{name:`Impact Mapping`,sig:`am`,aiLean:3,okrs:[`p`,`j`],jmCore:true,
+what:`The ability to map design decisions to measurable business and user outcomes — and communicate this to leadership — earns UX a seat at the strategy table. AI can model impact scenarios; humans must define what impact means.`,
+before:`Impact mapping was often done informally or retrospectively — connecting design decisions to outcomes after the fact, or estimating impact in a loosely reasoned way.`,
+after:`AI can model impact scenarios, run sensitivity analyses, and generate impact maps from structured inputs quickly. The skill shifts to the strategic layer: defining what "impact" means for this journey, which outcomes matter most, and — in the moment of presenting to leadership — making the argument for why UX investment produces business value.`,
+seniority:[
+{level:`pro`,label:`Professional`,desc:`Connects design decisions to user outcomes clearly. Can estimate the impact of design changes on task success, error rate, or NPS at a basic level. Presents impact framing in design recommendations.`},
+{level:`sen`,label:`Senior`,desc:`Designs the impact measurement framework for a journey area. Connects user outcomes to business outcomes explicitly. Presents impact projections to stakeholders with appropriate confidence and caveats.`},
+{level:`pri`,label:`Lead / Principal`,desc:`Owns the UX impact narrative for Volvo Group. Defines how UX ROI is calculated and communicated. Presents the business case for journey management investment to leadership with the credibility that comes from connected, evidence-backed impact claims.`}
+],
+devActions:[
+{n:`01`,text:`<strong>Build an impact map for one current project.</strong> For the journey you're working on, map: actor (who) → impact (what behaviour change) → deliverable (what we're building) → goal (business outcome). The discipline of completing all four columns reveals assumptions you didn't know you were making.`},
+{n:`02`,text:`<strong>Use Claude to model three impact scenarios.</strong> Give Claude the relevant context about a Volvo product and ask it to model three impact scenarios for a design change: conservative, realistic, and optimistic. Then use your domain knowledge to challenge and refine the output. This builds business impact fluency quickly.`},
+{n:`03`,text:`<strong>Present an impact claim and track it.</strong> Make a specific, measurable impact claim for a design change before it launches. Track the actual outcome after launch. Whether you're right or wrong, the discipline of making and testing predictions builds your impact estimation instinct faster than any other method.`}
+]}
+]}
+];
+const FLAT_SKILLS=[];
+DISCIPLINES.forEach(d=>d.skills.forEach(s=>FLAT_SKILLS.push({...s,disc:d})));
+
+let activeSigs=new Set(['ev','am','en']),activeOkr='all',activeDiscs=new Set(['ge','uxd','uxr','sd']),selectedIdx=null;
+
+function sigLabel(s){return{ev:'Evolves',am:'Amplified',en:'Enduring'}[s]}
+function aiLabel(s){return{ev:'AI takes execution',am:'AI multiplies reach',en:'AI assists periphery'}[s]}
+function aiBar(lean,sig,size=5){return Array.from({length:size},(_,i)=>`<div class="sk-ai-seg${i<lean?' fill '+sig:''}"></div>`).join('')}
+function drAiBar(lean){return Array.from({length:5},(_,i)=>`<div class="dr-ai-seg${i<lean?' fill':''}"></div>`).join('')}
+
+function countAll(){
+  let ev=0,am=0,en=0;
+  FLAT_SKILLS.forEach(s=>{if(s.sig==='ev')ev++;else if(s.sig==='am')am++;else en++;});
+  document.getElementById('sn-ev').textContent=ev;
+  document.getElementById('sn-am').textContent=am;
+  document.getElementById('sn-en').textContent=en;
+}
+
+function buildSpotlight(){
+  const grid=document.getElementById('jm-grid');
+  grid.innerHTML='';
+  FLAT_SKILLS.forEach((sk,i)=>{
+    if(!sk.jmCore)return;
+    const card=document.createElement('div');
+    card.className='jm-card';
+    card.onclick=()=>openDrawer(i);
+    card.innerHTML=`
+      <div class="jm-chead">
+        <div class="jm-cbadges">
+          <span class="jm-disc ${sk.disc.id}">${sk.disc.label}</span>
+          <span class="jm-sig ${sk.sig}">${sigLabel(sk.sig)}</span>
+        </div>
+        <div class="jm-cname">${sk.name}</div>
+      </div>
+      <div class="jm-expand-hint">↗ click to explore</div>`;
+    grid.appendChild(card);
+  });
+}
+
+function renderMain(){
+  const main=document.getElementById('main');
+  main.innerHTML='';
+  DISCIPLINES.forEach(disc=>{
+    if(!activeDiscs.has(disc.id))return;
+    const sec=document.createElement('div');
+    sec.className='disc-section';
+    sec.innerHTML=`<div class="disc-header"><span class="disc-label-big ${disc.cls}">${disc.label}</span><span class="disc-desc">${disc.desc}</span><div class="disc-line"></div></div>`;
+    const grid=document.createElement('div');
+    grid.className='skills-grid';
+    disc.skills.forEach(sk=>{
+      const flatIdx=FLAT_SKILLS.findIndex(f=>f.name===sk.name&&f.disc.id===disc.id);
+      const sigMatch=activeSigs.has(sk.sig);
+      const okrMatch=activeOkr==='all'||sk.okrs.includes(activeOkr);
+      const dim=!sigMatch||!okrMatch;
+      const card=document.createElement('div');
+      card.className=`sk-card ${sk.sig}${sk.jmCore?' jm-core':''}${dim?' dimmed':''}`;
+      card.id=`sk-card-${flatIdx}`;
+      card.onclick=()=>openDrawer(flatIdx);
+      const okrTags=sk.okrs.map(o=>`<span class="sk-okr ${o}">${{p:'Practices',j:'Journey',g:'Growth'}[o]}</span>`).join('');
+      const jmBadge=sk.jmCore?`<span class="sk-jm">JM Core</span>`:'';
+      card.innerHTML=`
+        <div class="sk-top">
+          <div class="sk-name">${sk.name}</div>
+          <div class="sk-badges">${jmBadge}<span class="sk-sig ${sk.sig}">${sigLabel(sk.sig)}</span></div>
+        </div>
+        <div class="sk-what">${sk.what.substring(0,120)}…</div>
+        <div class="sk-footer">
+          <div>
+            <div class="sk-ai-label">${aiLabel(sk.sig)}</div>
+            <div class="sk-ai-bar">${aiBar(sk.aiLean,sk.sig)}</div>
+          </div>
+          <div class="sk-okr-tags">${okrTags}</div>
+        </div>
+        <div class="sk-expand"><span class="sk-expand-arrow">›</span> click to explore</div>`;
+      grid.appendChild(card);
+    });
+    sec.appendChild(grid);
+    main.appendChild(sec);
+  });
+}
+
+
+// Principle relevance per skill name (most active 1-2 per skill)
+const SKILL_PRINCIPLES={
+  'Storytelling':['ic','rc'],'User Centricity':['lc','ec'],'Workshop Facilitation':['rc','ie'],
+  'Collaboration':['rc','lc'],'Adaptability':['ie','lc'],'Organizational Skills':['eb','rc'],
+  'Critical Thinking':['eb','ec'],
+  'Interaction Design':['lc','ie'],'Prototyping':['ic','ie'],'Information Architecture':['ec','eb'],
+  'Usability Research':['eb','lc'],'User Interface Design':['ic','ie'],'User Journey':['lc','ec'],
+  'UX Writing':['lc','ic'],'Data Visualisation':['ic','eb'],'Technical Understanding':['ec','eb'],
+  'Secondary Research':['eb','ec'],'Generative Research':['lc','eb'],'Evaluative Research':['eb','ie'],
+  'Summative Research':['eb','lc'],'Research Design (Scope)':['ec','eb'],'Research Ops':['rc','eb'],
+  'Packaging Data':['ic','eb'],'Defining UX Metrics':['eb','ec'],'Stakeholder Engagement':['rc','lc'],
+  'Stakeholder Management':['rc','ec'],'Service Blueprinting':['ec','eb'],'Experience Journey':['lc','ec'],
+  'Cross-Channel Strategy':['ec','rc'],'Systemic Design':['ec','lc'],'Change Management':['rc','lc'],
+  'Business Design':['ec','eb'],'Synthesis':['ic','eb'],'Advanced Facilitation':['rc','ie'],
+  'Impact Mapping':['eb','ec'],
+};
+const PRINCIPLES_SHORT={
+  lc:{label:'Life-centred',color:'#177844',bg:'rgba(42,171,148,.12)',brd:'rgba(42,171,148,.2)'},
+  ec:{label:'Expanded context',color:'#2563eb',bg:'rgba(59,111,232,.12)',brd:'rgba(59,111,232,.2)'},
+  rc:{label:'Radical collaboration',color:'#9a6400',bg:'rgba(240,168,74,.12)',brd:'rgba(240,168,74,.2)'},
+  eb:{label:'Evidence-based',color:'#6b3fa0',bg:'rgba(176,122,255,.12)',brd:'rgba(176,122,255,.2)'},
+  ic:{label:'Infused creativity',color:'#b91c4a',bg:'rgba(232,74,111,.12)',brd:'rgba(232,74,111,.2)'},
+  ie:{label:'Iterative explorations',color:'#3d7a1c',bg:'rgba(74,144,32,.12)',brd:'rgba(74,144,32,.2)'},
+};
+function openDrawer(idx){
+  selectedIdx=idx;
+  const sk=FLAT_SKILLS[idx];
+  document.querySelectorAll('.sk-card').forEach(el=>el.classList.remove('active'));
+  const card=document.getElementById(`sk-card-${idx}`);
+  if(card)card.classList.add('active');
+
+  const discBadge=document.getElementById('dr-disc-badge');
+  discBadge.textContent=sk.disc.label;
+  discBadge.className=`dr-disc-badge disc-label-big ${sk.disc.cls}`;
+
+  document.getElementById('dr-name').textContent=sk.name;
+
+  const okrTags=sk.okrs.map(o=>`<span class="dr-okr ${o}">${{p:'OKR 1 · Practices',j:'OKR 2 · Journey',g:'OKR 3 · Growth'}[o]}</span>`).join('');
+  const jmBadge=sk.jmCore?`<span class="dr-jm-badge">JM Core</span>`:'';
+  document.getElementById('dr-badges').innerHTML=`<span class="dr-sig ${sk.sig}">${sigLabel(sk.sig)}</span>${jmBadge}${okrTags}`;
+
+  const sigLabel2={ev:'Evolves — the skill stays, the practice changes',am:'Amplified — AI makes this more powerful and more expected',en:'Enduring — fundamentally human, AI doesn\'t change it'}[sk.sig];
+  const sigEl=document.getElementById('dr-sig-label');
+  sigEl.textContent=sigLabel2;
+  sigEl.className=`dr-sec-label ${sk.sig}`;
+
+  // Render principle tags for this skill
+  const skillPrincs=SKILL_PRINCIPLES[sk.name]||[];
+  const drPrincEl=document.getElementById('dr-principles');
+  if(drPrincEl){
+    if(skillPrincs.length>0){
+      drPrincEl.innerHTML='<div style="font-size:11.5px;color:var(--txt3);font-family:DM Mono,monospace;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">Active principles</div>'+
+        skillPrincs.map(pid=>{
+          const pr=PRINCIPLES_SHORT[pid];
+          return '<span style="display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:3px;background:'+pr.bg+';color:'+pr.color+';border:1px solid '+pr.brd+';font-family:DM Mono,monospace;margin-right:5px;margin-bottom:4px">'+pr.label+'</span>';
+        }).join('');
+      drPrincEl.style.display='block';
+    } else {
+      drPrincEl.style.display='none';
+    }
+  }
+
+  document.getElementById('dr-what').textContent=sk.what;
+  document.getElementById('dr-before').textContent=sk.before;
+  document.getElementById('dr-after').textContent=sk.after;
+  document.getElementById('dr-ai-segs').innerHTML=drAiBar(sk.aiLean);
+
+  // AI readiness observable behaviours
+  const aiPracticeDefs={
+    ev:{
+      behaviours:[
+        `I direct AI tools with a precise brief — I don\'t accept default output`,
+        `I spend my time on judgment and evaluation, not execution`,
+        `I can articulate what AI did well and where my judgment improved the output`,
+        `I use Figma Make, Copilot, or Dovetail AI as a starting point, not a finish line`
+      ],
+      question:`Has the way I work on this skill genuinely changed because of AI, or am I using it occasionally without it affecting my process or output?`
+    },
+    am:{
+      behaviours:[
+        `I use AI to operate at a scale or quality level that would have taken me longer before`,
+        `I produce work that would have taken twice as long without AI tools`,
+        `I use AI to stress-test my own thinking — generating counter-arguments and alternatives`,
+        `I actively combine AI capability with my strongest human judgment`
+      ],
+      question:`Am I using AI to genuinely amplify my reach and output, or is it still something I add on at the end without it changing what I produce?`
+    },
+    en:{
+      behaviours:[
+        `I invest in the deeply human dimension of this skill — the part AI cannot replicate`,
+        `I use AI for peripheral tasks to protect my time for the irreplaceable core`,
+        `I can clearly articulate why my human contribution here is irreplaceable`,
+        `I am careful not to automate the parts of this skill that require genuine human presence`
+      ],
+      question:`Am I genuinely investing in what makes me irreplaceable here, or am I using the \'enduring\' label as a reason not to engage with AI at all?`
+    }
+  };
+  const practDef=aiPracticeDefs[sk.sig]||aiPracticeDefs.am;
+  const practEl=document.getElementById('dr-ai-practice-body');
+  if(practEl){
+    practEl.innerHTML=`
+      <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:10px">
+        ${practDef.behaviours.map(b=>`<div style="font-size:14px;color:var(--txt2);line-height:1.5;display:flex;gap:8px;align-items:flex-start"><span style="color:var(--p-int);flex-shrink:0;margin-top:3px;font-size:12.5px">✓</span><span>${b}</span></div>`).join(``)}
+      </div>
+      <div style="font-size:14px;color:var(--txt2);padding:8px 11px;border-radius:5px;background:rgba(59,111,232,.08);border:1px solid rgba(59,111,232,.18);line-height:1.6;font-style:italic">
+        <span style="font-size:11.5px;font-weight:600;font-family:'Volvo Novum',sans-serif;color:var(--ai-t);margin-right:6px;text-transform:uppercase;letter-spacing:.08em;font-style:normal">Reflect</span>${practDef.question}
+      </div>`;
+  }
+
+  const assocHtml=`<div class="lv-item" style="background:rgba(100,110,160,.10);border:1px solid rgba(100,110,160,.22);padding:11px 13px;border-radius:var(--r)"><div class="lv-badge" style="color:#4a5a8a;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-family:'Volvo Novum',sans-serif;margin-bottom:4px">Associate</div><div class="lv-desc" style="font-size:14px;color:var(--txt2);line-height:1.6">Building foundational awareness of this skill. Actively learning through observation, guided practice, and feedback. Expected to apply the skill with support and direction from senior team members.</div></div>`;
+document.getElementById('dr-seniority').innerHTML=assocHtml+sk.seniority.map(lv=>`
+    <div class="lv-item ${lv.level}">
+      <div class="lv-badge">${lv.label}</div>
+      <div class="lv-desc">${lv.desc}</div>
+    </div>`).join('');
+
+  document.getElementById('dr-dev-actions').innerHTML=sk.devActions.map(a=>`
+    <div class="dev-action">
+      <div class="dev-n">${a.n}</div>
+      <div class="dev-text">${a.text}</div>
+    </div>`).join('');
+
+  document.getElementById('dr-nav-pos').textContent=`${idx+1} of ${FLAT_SKILLS.length} skills`;
+  document.getElementById('dr-prev').disabled=idx===0;
+  document.getElementById('dr-next').disabled=idx===FLAT_SKILLS.length-1;
+  document.getElementById('dr-scroll').scrollTop=0;
+
+  document.getElementById('drawer').classList.add('open');
+  document.getElementById('backdrop').classList.add('open');
+}
+
+function closeDrawer(){
+  document.getElementById('drawer').classList.remove('open');
+  document.getElementById('backdrop').classList.remove('open');
+  document.querySelectorAll('.sk-card').forEach(el=>el.classList.remove('active'));
+  selectedIdx=null;
+}
+
+function navSkill(dir){
+  if(selectedIdx===null)return;
+  const next=selectedIdx+dir;
+  if(next>=0&&next<FLAT_SKILLS.length)openDrawer(next);
+}
+
+function toggleSig(sig,btn){
+  if(activeSigs.has(sig)){if(activeSigs.size===1)return;activeSigs.delete(sig);btn.selected=false;}
+  else{activeSigs.add(sig);btn.selected=true;}
+  renderMain();
+}
+
+function setOkr(o,btn){
+  activeOkr=o;
+  ['okr-all','okr-p','okr-j','okr-g'].forEach(id=>{
+    const el=document.getElementById(id);
+    el.selected=false;
+  });
+  btn.selected=true;
+  document.getElementById('jm-spotlight').style.display=(o==='all'||o==='j')?'block':'none';
+  renderMain();
+}
+
+function toggleDisc(disc,btn){
+  if(activeDiscs.has(disc)){if(activeDiscs.size===1)return;activeDiscs.delete(disc);btn.selected=false;}
+  else{activeDiscs.add(disc);btn.selected=true;}
+  renderMain();
+}
+
+document.getElementById('okr-all').selected=true;
+  // vcdk-chip-click event listeners for filter chips
+  ['ev','am','en'].forEach(sig=>{
+    const el=document.getElementById('sig-'+sig);
+    if(el) el.addEventListener('vcdk-chip-click',()=>toggleSig(sig,el));
+  });
+  ['all','p','j','g'].forEach(o=>{
+    const el=document.getElementById('okr-'+o);
+    if(el) el.addEventListener('vcdk-chip-click',()=>setOkr(o,el));
+  });
+  ['ge','uxd','uxr','sd'].forEach(disc=>{
+    const el=document.getElementById('disc-'+disc);
+    if(el) el.addEventListener('vcdk-chip-click',()=>toggleDisc(disc,el));
+  });
+
+countAll();
+buildSpotlight();
+renderMain();
+</script>
+<div style="position:fixed;bottom:8px;right:12px;font-size:11px;color:var(--txt3);font-family:'Volvo Novum',sans-serif;letter-spacing:.06em;opacity:.5">v.1</div>
+</vcdk-theme-provider>
+</body>
+</html>
